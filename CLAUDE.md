@@ -10,6 +10,8 @@ Kural: okuma yazıları yalnızca içerik oturumunda yazılır. Altyapı oturumu
 
 ## Ana sayfa (Sabah Masası, v8)
 - index.html'deki `ol.list` kaynak listedir ve gizlidir; kuyruk betiği yeni `<li>` kartını buraya ekler, arsiv.html de bu listeyi okur. Biçimi değiştirme.
+- Önceki iki günün yanında koyu "Rastgele" kartı: ana sayfada görünmeyen okumalardan (bugün, iki gün ve 8 satır dışındakiler) karışık sırayla, 5 saniyede bir yana kayarak değişir; imleç üstündeyken de durmaz (sahibinin kararı).
+- Bugün bloğundaki fotoğraf imlece tepki vermez; yalnızca açılış efekti, yavaş yakınlaşma ve kaydırma paralaksı var.
 - Sayfadaki betik listeden üç bölüm kurar: sarı panelde bugünün okuması, altında önceki iki gün, sonra "Önceki sabahlar" (8 satır; konu seçilince o konudaki tüm okumalar). Üst çubukta "Rastgele oku" bugünkü dışındaki tüm okumalardan seçer.
 - Site adı "Erken Okumalar" (1 Aralık 2026'dan önce "Claude ile Erken Okumalar"). Yeni metinlerde, başlıklarda ve araclar/build.py'de bu ad kullanılır.
 - Ortak görünüm style.css'in sonundaki "v8 Sabah Masası" katmanında: üst çubuk, konu kareleri, okuma sayfası, arşiv ve abone sayfaları. Ana sayfaya özel kısımlar (bugün bloğu ve efektleri) home.css'te. Yazı: Young Serif (başlık) + Figtree (metin). Konu renkleri k0–k5, konular okuma sayısına göre sıralanıp sırayla renk alır; okuma sayfalarında site.js etiketleri aynı renklerle boyar.

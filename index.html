@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261201d">
-<link rel="stylesheet" href="home.css?v=20261201b">
+<link rel="stylesheet" href="home.css?v=20261201c">
 <script data-goatcounter="https://thezngn.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <!-- og -->
 <meta property="og:site_name" content="Erken Okumalar">
@@ -126,14 +126,35 @@ if(!still){
  var par=todayEl.querySelector('.sm-par'),tick=false;
  function para(){tick=false;var r=todayEl.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;var p=(r.top+r.height/2-innerHeight/2)/innerHeight;par.style.transform='translate3d(0,'+(p*-60).toFixed(1)+'px,0)'}
  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(para)}},{passive:true});para();
- todayEl.addEventListener('pointermove',function(e){var r=todayEl.getBoundingClientRect();todayEl.style.setProperty('--mx',((e.clientX-r.left)/r.width-.5).toFixed(3));todayEl.style.setProperty('--my',((e.clientY-r.top)/r.height-.5).toFixed(3))});
- todayEl.addEventListener('pointerleave',function(){todayEl.style.setProperty('--mx',0);todayEl.style.setProperty('--my',0)});
 }
 document.getElementById('sm-strip').innerHTML='<span><b>'+DAY[now.d.getDay()]+', '+full(now.d)+'</b> · '+esc(now.tags.join(', '))+'</span><span>Sonraki okuma '+(isToday?'yarın ':'')+'07.45’te</span>';
 
 /* Önceki iki gün */
 function when(r){var n=ago(r.d);return (n===1?'Dün · ':n===2?'Önceki gün · ':'')+r.d.getDate()+' '+MON[r.d.getMonth()]+' '+DAY[r.d.getDay()]}
 document.getElementById('sm-prev').innerHTML=prev.map(function(r){return '<a class="sm-pc" href="'+esc(r.href)+'">'+ph(r)+'<div class="sm-in"><span class="sm-when">'+when(r)+'</span>'+tags(r)+'<h3>'+esc(r.title)+'</h3><p class="sm-desc" data-for="'+esc(r.href)+'" hidden></p><div class="sm-meta" data-rd="'+esc(r.href)+'"><span>'+esc(r.dur)+'</span></div></div></a>'}).join('');
+
+/* Rastgele kartı: ana sayfada görünmeyen okumalardan, 5 saniyede bir yana kayarak değişir (durmaz).
+   Kapak fotoğrafları hazırlandıktan sonra çağrılır (aşağıda). */
+function initRandom(){
+ var pool=items.slice(3+ROWS);if(pool.length<2)pool=items.slice(1);
+ for(var i=pool.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=pool[i];pool[i]=pool[j];pool[j]=t}
+ var box=document.createElement('aside');box.className='sm-rc';box.setAttribute('aria-label','Rastgele okuma');
+ box.innerHTML='<div class="sm-rc-head"><span class="sm-eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3.5c2 0 3.2 1 4.3 2.8l2.4 4.4c1 1.8 2.3 2.8 4.3 2.8H21"/><path d="M18 14l3 3-3 3"/><path d="M3 17h3.5c1.2 0 2.1-.4 2.8-1.1"/><path d="M15.2 8.1c.7-.7 1.6-1.1 2.8-1.1H21"/><path d="M18 4l3 3-3 3"/></svg>Rastgele</span><span class="sm-rc-n" aria-hidden="true"></span></div><div class="sm-rc-stage" aria-live="off"></div>';
+ document.getElementById('sm-prev').appendChild(box);
+ var stage=box.querySelector('.sm-rc-stage'),num=box.querySelector('.sm-rc-n'),k=0,cur=null;
+ function slide(r){var a=document.createElement('a');a.className='sm-rs';a.href=r.href;
+  a.innerHTML=ph(r)+'<div class="sm-rs-in">'+tags(r)+'<h3>'+esc(r.title)+'</h3><span class="sm-meta"><span>'+r.d.getDate()+' '+MON[r.d.getMonth()]+' '+r.d.getFullYear()+'</span><span>'+esc(r.dur)+'</span></span></div>';
+  load(a.querySelector('.sm-ph'));return a}
+ function next(first){var r=pool[k%pool.length],el=slide(r);k++;num.textContent=(((k-1)%pool.length)+1)+' / '+pool.length;
+  /* sonraki kartın fotoğrafını önceden yükle */
+  var pre=pool[k%pool.length];if(pre&&covers&&covers[pre.href]){var im=new Image();im.src=covers[pre.href].replace(/^images\//,'images/kucuk/')}
+  if(first||still){stage.innerHTML='';stage.appendChild(el);cur=el;return}
+  el.classList.add('enter');stage.appendChild(el);var old=cur;cur=el;
+  requestAnimationFrame(function(){requestAnimationFrame(function(){el.classList.remove('enter');if(old)old.classList.add('leave')})});
+  setTimeout(function(){if(old&&old.parentNode)old.parentNode.removeChild(old)},800)}
+ next(true);
+ setInterval(function(){if(!document.hidden)next(false)},5000);
+}
 
 /* Önceki sabahlar + konu süzgeci */
 var rows=document.getElementById('sm-rows');
@@ -170,6 +191,7 @@ function fromPage(fig,href){fetch(href).then(function(r){return r.ok?r.text():''
 function load(fig){if(!fig||fig._l)return;fig._l=1;var h=fig.getAttribute('data-img');if(covers===null){wait.push(fig);return}covers[h]?setImg(fig,covers[h]):fromPage(fig,h)}
 fetch('kapaklar.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():{}}).catch(function(){return{}}).then(function(j){covers=j||{};wait.splice(0).forEach(function(f){f._l=0;load(f)})});
 [].forEach.call(document.querySelectorAll('#sm-today .sm-hero,#sm-prev .sm-ph'),load);
+initRandom();
 filter();
 
 /* Açıklamalar feed.xml'den */
