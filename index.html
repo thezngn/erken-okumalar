@@ -159,8 +159,13 @@ pick();rnd.addEventListener('click',function(){setTimeout(pick,0)});
 /* Kapak fotoğrafları: kapaklar.json, yoksa okuma sayfasındaki ilk fotoğraf */
 var covers=null,wait=[];
 function setImg(fig,src){var img=fig.querySelector('img');if(!src){return}
- img.onerror=function(){img.onerror=null;img.src=src};img.onload=function(){fig.classList.add('ok')};
- img.src=src.replace(/^images\//,'images/kucuk/')}
+ img.onerror=function(){img.onerror=null;img.removeAttribute('srcset');img.src=src};img.onload=function(){fig.classList.add('ok')};
+ if(fig.classList.contains('sm-hero')){
+  /* Bugün bloğu: yüksek çözünürlüklü kopya (2400 px); yakınlaşma efektinde de net kalsın diye ekran genişliğinden büyük seçilir */
+  img.sizes='(max-width:900px) 100vw, 62vw';
+  img.srcset=src.replace(/^images\//,'images/genis/')+' 2400w';
+  img.src=src.replace(/^images\//,'images/genis/');
+ }else img.src=src.replace(/^images\//,'images/kucuk/')}
 function fromPage(fig,href){fetch(href).then(function(r){return r.ok?r.text():''}).then(function(t){var m=t.match(/<figure class="photo">\s*<img[^>]*src="(images\/[^"]+)"/);setImg(fig,m&&m[1])}).catch(function(){})}
 function load(fig){if(!fig||fig._l)return;fig._l=1;var h=fig.getAttribute('data-img');if(covers===null){wait.push(fig);return}covers[h]?setImg(fig,covers[h]):fromPage(fig,h)}
 fetch('kapaklar.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():{}}).catch(function(){return{}}).then(function(j){covers=j||{};wait.splice(0).forEach(function(f){f._l=0;load(f)})});

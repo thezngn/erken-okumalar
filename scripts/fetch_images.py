@@ -44,6 +44,29 @@ def main():
             failures.append(item["file"])
             print(f"HATA: {item['file']}: {exc}", file=sys.stderr)
 
+    # Ana sayfadaki "bugün" bloğu için yüksek çözünürlüklü kopya: aynı kaynaktan 2400 px.
+    # Kaynak adresinde w=1600 yoksa make_thumbs.py asıl dosyadan üretir.
+    wide_dir = os.path.join(out_dir, "genis")
+    os.makedirs(wide_dir, exist_ok=True)
+    for item in items:
+        dest = os.path.join(wide_dir, item["file"])
+        if (os.path.exists(dest) and os.path.getsize(dest) > 0) or "w=1600" not in item["url"]:
+            continue
+        try:
+            req = urllib.request.Request(item["url"].replace("w=1600", "w=2400"), headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                if not resp.headers.get_content_type().startswith("image/"):
+                    raise ValueError("görsel değil")
+                data = resp.read(MAX_BYTES + 1)
+            if not data or len(data) > MAX_BYTES:
+                raise ValueError("boş ya da 8 MB'dan büyük")
+            with open(dest, "wb") as out:
+                out.write(data)
+            print(f"geniş kopya indirildi: {item['file']} ({len(data) // 1024} KB)")
+        except Exception as exc:
+            # Geniş kopya zorunlu değil; make_thumbs.py asıl dosyadan üretir.
+            print(f"geniş kopya indirilemedi: {item['file']}: {exc}", file=sys.stderr)
+
     if failures:
         print("İndirilemeyenler: " + ", ".join(failures), file=sys.stderr)
         sys.exit(1)

@@ -16,6 +16,7 @@ Kural: okuma yazıları yalnızca içerik oturumunda yazılır. Altyapı oturumu
 - Okuma sayfalarının üst çubuğunu site.js ekler (sayfada `.sm-top` yoksa); eski `.hero` bandı gizlidir ama sayfada kalmalı (sayaç ona bakıyor).
 - Kapak fotoğrafları kapaklar.json'dan gelir (okuma sayfasındaki ilk `figure.photo` görseli). ensure_og.py her çalıştığında bu dosyayı yeniler; listede olmayan okumanın fotoğrafını sayfa kendisi okuma sayfasından bulur.
 - Kartlar fotoğrafların küçük kopyalarını kullanır: images/kucuk/ (en fazla 900 px). fetch-images.yml yeni fotoğraf indirince scripts/make_thumbs.py ile üretir; küçük kopya yoksa sayfa tam boy fotoğrafa döner.
+- Ana sayfadaki "bugün" bloğu yüksek çözünürlüklü kopyayı kullanır: images/genis/ (2400 px, kaynaktan w=2400 ile indirilir). İçerik oturumu fotoğraf seçerken kaynağın en az 2400 px genişlikte olmasına dikkat etmeli; yatay (manzara) fotoğraflar bu blokta en iyi görünür.
 - style.css veya site.js değişince tüm sayfalardaki `?v=` değerini birlikte artır (yayin/ altındaki sayfalar dahil).
 - Bulut görevleri: her sabah 07:45'te yayin-kuyrugu.yml iş akışını başlatır; Pazar 10:17'de haftalık konu sorusu gelir.
 
