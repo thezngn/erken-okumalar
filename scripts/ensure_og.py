@@ -4,7 +4,7 @@ Okuma sayfaları: başlık <h1>'den, özet meta description'dan, görsel yazın�
 fotoğrafından (yoksa images/og.png). Ana sayfa, arşiv ve abone: site kartı.
 Etiketler <!-- og --> ... <!-- /og --> arasında durur; her çalıştırmada yenilenir.
 """
-import glob, html, os, re
+import glob, html, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://thezngn.github.io/erken-okumalar/"
@@ -35,6 +35,7 @@ def tags(title, desc, url, image, kind):
 
 
 changed = []
+covers = {}
 for f in sorted(glob.glob(os.path.join(ROOT, "*.html"))):
     name = os.path.basename(f)
     s = open(f, encoding="utf-8").read()
@@ -52,9 +53,19 @@ for f in sorted(glob.glob(os.path.join(ROOT, "*.html"))):
         desc = d.group(1) if d else SITE_DESC
         img = re.search(r'<figure class="photo">\s*<img[^>]*src="(images/[^"]+)"', t)
         image = BASE + (img.group(1) if img and os.path.exists(os.path.join(ROOT, img.group(1))) else "images/og.png")
+        if img and os.path.exists(os.path.join(ROOT, img.group(1))):
+            covers[name] = img.group(1)
         block = tags(title, desc, BASE + name, image, "article")
     t = t.replace("</head>", block + "\n</head>", 1)
     if t != s:
         open(f, "w", encoding="utf-8").write(t)
         changed.append(name)
 print("güncellendi: " + ", ".join(changed) if changed else "değişiklik yok")
+
+# Ana sayfa kartlarının kapak fotoğrafları: {"<okuma>.html": "images/<foto>.jpg"}
+cover_path = os.path.join(ROOT, "kapaklar.json")
+new = json.dumps(covers, ensure_ascii=False, indent=0, sort_keys=True) + "\n"
+old = open(cover_path, encoding="utf-8").read() if os.path.exists(cover_path) else ""
+if new != old:
+    open(cover_path, "w", encoding="utf-8").write(new)
+    print("kapaklar.json güncellendi (%d okuma)" % len(covers))

@@ -6,7 +6,13 @@ Bu depo tek gerçek kaynaktır. Hangi oturum (sohbet sekmesi, bulut görevi) ça
 Kural: okuma yazıları yalnızca içerik oturumunda yazılır. Altyapı oturumu yazı yazmaz, konu seçmez, kuyruğa yazı eklemez; yazı sorunu görürse içerik oturumuna iletilmesi için Emrah'a söyler.
 
 - İçerik oturumu: yazıları araştırır, yazar, yayin/ altına koyar, yayin/kuyruk.json'a ekler.
-- Altyapı oturumu ("Erken okumalar sayfası tasarımı" sohbeti, gh erişimi var): tasarım, style.css, iş akışları (notify, email, fetch-images, yayin-kuyrugu), GitHub Actions kontrolü.
+- Altyapı ve tasarım oturumu (1 Aralık 2026'dan itibaren Claude Code'daki "Erken_okumalar" masaüstü oturumu, gh erişimi var): tasarım, style.css, home.css, iş akışları (notify, email, fetch-images, yayin-kuyrugu), GitHub Actions kontrolü.
+
+## Ana sayfa (Sabah Masası, v8)
+- index.html'deki `ol.list` kaynak listedir ve gizlidir; kuyruk betiği yeni `<li>` kartını buraya ekler, arsiv.html de bu listeyi okur. Biçimi değiştirme.
+- Sayfadaki betik listeden üç bölüm kurar: sarı panelde bugünün okuması, altında önceki iki gün, sonra "Önceki sabahlar" (8 satır; konu seçilince o konudaki tüm okumalar). Üst çubukta "Rastgele oku" bugünkü dışındaki tüm okumalardan seçer.
+- Stiller home.css'te (yalnızca index.html yükler). Yazı: Young Serif (başlık) + Figtree (metin). Konu renkleri k0–k5, konular okuma sayısına göre sıralanıp sırayla renk alır.
+- Kapak fotoğrafları kapaklar.json'dan gelir (okuma sayfasındaki ilk `figure.photo` görseli). ensure_og.py her çalıştığında bu dosyayı yeniler; listede olmayan okumanın fotoğrafını sayfa kendisi okuma sayfasından bulur.
 - Bulut görevleri: her sabah 07:45'te yayin-kuyrugu.yml iş akışını başlatır; Pazar 10:17'de haftalık konu sorusu gelir.
 
 ## Yayın akışı
