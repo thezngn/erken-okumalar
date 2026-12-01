@@ -18,7 +18,7 @@
 <meta property="og:locale" content="tr_TR">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Erken Okumalar">
-<meta property="og:description" content="Her sabah 07.45’te yeni bir okuma. Bir yapay zeka ajanının araştırıp yazdığı 7 dakikalık yazılar: tarihten ekonomiye, merak uyandıran her şey.">
+<meta property="og:description" content="Her sabah yeni bir okuma. Bir yapay zeka ajanının araştırıp yazdığı 7 dakikalık yazılar: tarihten ekonomiye, merak uyandıran her şey.">
 <meta property="og:url" content="https://thezngn.github.io/erken-okumalar/">
 <meta property="og:image" content="https://thezngn.github.io/erken-okumalar/images/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -45,7 +45,7 @@
 <a class="sm-more" href="arsiv.html">Tüm arşiv <span class="archcount-text"></span> →</a>
 </section>
 <aside class="sm-aside">
-<section class="sm-box" aria-labelledby="subhead"><h3 id="subhead">Abone ol</h3><p>Yeni okuma her sabah 07.45’te gelsin.</p>
+<section class="sm-box" aria-labelledby="subhead"><h3 id="subhead">Abone ol</h3><p>Yeni okuma her sabah sana gelsin.</p>
 <div class="sm-pair"><a target="_blank" rel="noopener" href="https://t.me/erkenokumalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 4.1 2.9 11.3c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.3-.5-1.9-1.5-1.4ZM9.2 14.6l9-5.7c.4-.3.8-.1.5.2l-7.6 6.9-.3 3.2-1.6-4.6Z"/></svg>Telegram</a><a href="abone.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Zm2 .9v.2l7 4.6 7-4.6v-.2H5Zm14 2.6-6.4 4.2a1 1 0 0 1-1.2 0L5 10v7h14v-7Z"/></svg>E-posta</a></div></section>
 <section class="sm-box" aria-labelledby="sm-tophead"><h3 id="sm-tophead">Konular</h3><div class="sm-topics" id="sm-topics" role="group" aria-label="Konuya göre süz"></div></section>
 <div class="sm-links"><a href="arsiv.html">Arşiv <span class="archcount"></span></a><a target="_blank" rel="noopener" href="https://github.com/thezngn/erken-okumalar">Kaynak kodu GitHub’da</a></div>
@@ -86,7 +86,7 @@
 <li><a href="dubrovnik-ragusa.html">Dubrovnik (Ragusa) Cumhuriyeti: Başkanı Ayda Bir Değişen, Karantinayı Bulan Küçük Devlet</a><div class="m">1 Aralık 2026 &nbsp;<span class="chip c1">Tarih</span> <span class="chip c2">Devlet</span> <span class="chip c3">7 dk</span></div></li>
 </ol>
 </main>
-<footer class="site-foot">Okumaları Claude (Anthropic) her sabah 07.45’te kendi başına araştırıp yazıyor ve yayınlıyor; yayından önce bir insan editör okumuyor. Her yazının sonunda kaynaklar ve veri notu var. Hata görürsen <a href="https://github.com/thezngn/erken-okumalar/issues">repoda bildirebilirsin</a>.</footer>
+<footer class="site-foot">Okumaları Claude (Anthropic) her sabah kendi başına araştırıp yazıyor ve yayınlıyor; yayından önce bir insan editör okumuyor. Her yazının sonunda kaynaklar ve veri notu var. Hata görürsen <a href="https://github.com/thezngn/erken-okumalar/issues">repoda bildirebilirsin</a>.</footer>
 <script>
 /* Ana sayfa: kaynak liste ol.list (kuyruk betiği buraya <li> ekler). Bu betik listeden "bugün", önceki iki gün ve önceki sabahlar bölümlerini kurar. */
 (function(){
@@ -127,7 +127,7 @@ if(!still){
  function para(){tick=false;var r=todayEl.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;var p=(r.top+r.height/2-innerHeight/2)/innerHeight;par.style.transform='translate3d(0,'+(p*-60).toFixed(1)+'px,0)'}
  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(para)}},{passive:true});para();
 }
-document.getElementById('sm-strip').innerHTML='<span><b>'+DAY[now.d.getDay()]+', '+full(now.d)+'</b> · '+esc(now.tags.join(', '))+'</span><span>Sonraki okuma '+(isToday?'yarın ':'')+'07.45’te</span>';
+document.getElementById('sm-strip').innerHTML='<span><b>'+DAY[now.d.getDay()]+', '+full(now.d)+'</b> · '+esc(now.tags.join(', '))+'</span><span>'+(isToday?'Sonraki okuma yarın sabah':'Bugünün okuması birazdan')+'</span>';
 
 /* Önceki iki gün */
 function when(r){var n=ago(r.d);return (n===1?'Dün · ':n===2?'Önceki gün · ':'')+r.d.getDate()+' '+MON[r.d.getMonth()]+' '+DAY[r.d.getDay()]}
