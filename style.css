@@ -508,9 +508,32 @@ a:hover{text-decoration-thickness:4px;color:var(--ink)}
 .sm-topband{border-bottom:1px solid var(--line);background:var(--paper)}
 .sm-brand{display:flex;align-items:center;gap:11px;margin-right:auto;min-width:0;text-decoration:none}
 .sm-brand .sm-name{font:400 clamp(19px,1rem + .6vw,23px)/1.1 var(--head);letter-spacing:-.01em;margin:0;color:var(--ink)}
-.sm-mark{width:32px;height:32px;border-radius:8px;background:#dde5ec;position:relative;overflow:hidden;flex:none}
-.sm-mark::before{content:"";position:absolute;left:8px;top:12px;width:16px;height:16px;border-radius:50%;background:#efb45b}
-.sm-mark::after{content:"";position:absolute;left:0;right:0;top:62%;bottom:0;background:#eef1ef;border-top:1.5px solid #1d2733}
+/* Logo: geceden sabaha dönen küp (yüzler: doğan güneş, açık kitap, gece, şafak). Küpü site.js kurar. */
+.sm-mark{font-size:34px;width:1em;height:1em;flex:none;position:relative;perspective:3em;--rx:0;--ry:0;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f5c444'/%3E%3Ccircle cx='16' cy='20' r='7.5' fill='%23fff3c4'/%3E%3Ccircle cx='16' cy='20' r='5.6' fill='%23f39a1e'/%3E%3Crect y='20' width='32' height='12' fill='%23f5c444'/%3E%3Crect x='3' y='20' width='26' height='2.4' fill='%2314161a'/%3E%3Crect x='9' y='25' width='14' height='1.8' fill='%2314161a'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.sm-mark.on{background:none}
+.sm-mark::before,.sm-mark::after{content:none}
+.sm-tilt{display:block;width:100%;height:100%;transform-style:preserve-3d;transform:rotateX(calc(var(--ry)*-24deg)) rotateY(calc(var(--rx)*30deg));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.sm-cube{display:block;position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:translateZ(-.5em) rotateX(-14deg) rotateY(-22deg);animation:sm-turn 12s cubic-bezier(.7,0,.25,1) infinite}
+@keyframes sm-turn{
+ 0%,18%{transform:translateZ(-.5em) rotateX(-14deg) rotateY(-22deg)}
+ 25%,43%{transform:translateZ(-.5em) rotateX(-14deg) rotateY(-112deg)}
+ 50%,68%{transform:translateZ(-.5em) rotateX(-14deg) rotateY(-202deg)}
+ 75%,93%{transform:translateZ(-.5em) rotateX(-14deg) rotateY(-292deg)}
+ 100%{transform:translateZ(-.5em) rotateX(-14deg) rotateY(-382deg)}}
+.sm-cube i{position:absolute;inset:0;backface-visibility:hidden;background:center/100% 100% no-repeat;box-shadow:inset 0 0 0 .02em rgba(20,22,26,.25)}
+.sm-cube .f1{transform:translateZ(.5em);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f5c444'/%3E%3Ccircle cx='16' cy='20' r='7.5' fill='%23fff3c4'/%3E%3Ccircle cx='16' cy='20' r='5.6' fill='%23f39a1e'/%3E%3Crect y='20' width='32' height='12' fill='%23f5c444'/%3E%3Crect x='3' y='20' width='26' height='2.4' fill='%2314161a'/%3E%3Crect x='9' y='25' width='14' height='1.8' fill='%2314161a'/%3E%3C/svg%3E")}
+.sm-cube .f2{transform:rotateY(90deg) translateZ(.5em);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Cpath d='M4 12Q10 9 16 12Q22 9 28 12V26Q22 23 16 26Q10 23 4 26Z' fill='%23fff' stroke='%2314161a' stroke-width='1.6' stroke-linejoin='round'/%3E%3Cpath d='M16 12V26' stroke='%2314161a' stroke-width='1.6'/%3E%3Cpath d='M7 15.5h6M7 18.5h6M19 15.5h6M19 18.5h4' stroke='%23f5c444' stroke-width='1.4'/%3E%3C/svg%3E")}
+.sm-cube .f3{transform:rotateY(180deg) translateZ(.5em);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231b2340'/%3E%3Ccircle cx='18' cy='13' r='6' fill='%23f3ecd2'/%3E%3Ccircle cx='21' cy='11' r='5.4' fill='%231b2340'/%3E%3Ccircle cx='8' cy='8' r='.9' fill='%23f3ecd2'/%3E%3Ccircle cx='25' cy='22' r='.8' fill='%23f3ecd2'/%3E%3Ccircle cx='10' cy='24' r='.7' fill='%23f3ecd2'/%3E%3C/svg%3E")}
+.sm-cube .f4{transform:rotateY(-90deg) translateZ(.5em);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='d' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%232b3566'/%3E%3Cstop offset='.55' stop-color='%23d9849a'/%3E%3Cstop offset='1' stop-color='%23f5c444'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' fill='url(%23d)'/%3E%3Cpath d='M10 24a6 6 0 0 1 12 0z' fill='%23fff3c4'/%3E%3Crect x='3' y='24' width='26' height='2.2' fill='%2314161a'/%3E%3C/svg%3E")}
+.sm-cube .f5{transform:rotateX(90deg) translateZ(.5em);background:#ffe48c}
+.sm-cube .f6{transform:rotateX(-90deg) translateZ(.5em);background:#14161a}
+/* Ad: küp döndüğünde "Okumalar" harfleri sırayla takla atar */
+.sm-name .ch{display:inline-block;white-space:pre}
+.sm-name .ch.fl{transform-origin:50% 55%;animation:sm-flip 12s cubic-bezier(.7,0,.25,1) infinite;animation-delay:calc(var(--n)*70ms)}
+@keyframes sm-flip{0%,19%{transform:rotateX(0)}24%,100%{transform:rotateX(360deg)}}
+@media (max-width:420px){.sm-mark{font-size:30px}}
+@media (prefers-reduced-motion:reduce){.sm-cube,.sm-name .ch{animation:none!important}}
 .sm-nav{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;font-size:14.5px}
 .sm-nav a{color:var(--muted);text-decoration:none}
 .sm-nav a:hover,.sm-nav a[aria-current="page"]{color:var(--ink)}

@@ -9,6 +9,29 @@
       '<a class="sm-rnd" href="arsiv.html" title="Rastgele bir okuma aç"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3.5c2 0 3.2 1 4.3 2.8l2.4 4.4c1 1.8 2.3 2.8 4.3 2.8H21"/><path d="M18 14l3 3-3 3"/><path d="M3 17h3.5c1.2 0 2.1-.4 2.8-1.1"/><path d="M15.2 8.1c.7-.7 1.6-1.1 2.8-1.1H21"/><path d="M18 4l3 3-3 3"/></svg>Rastgele oku</a></nav></div>';
     document.body.insertBefore(band,document.body.firstChild);top=band;
   }
+  /* Sekme simgesi: sayfada yoksa (okuma sayfaları) ekle */
+  if(!document.querySelector('link[rel="icon"]')){
+    var ic=document.createElement('link');ic.rel='icon';
+    ic.href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23f5c444'/%3E%3Ccircle cx='16' cy='20' r='8' fill='%23fff3c4'/%3E%3Ccircle cx='16' cy='20' r='6' fill='%23f39a1e'/%3E%3Crect y='20' width='32' height='12' rx='5' fill='%23f5c444'/%3E%3Crect x='3' y='20' width='26' height='2.8' fill='%2314161a'/%3E%3Crect x='9' y='25.5' width='14' height='2.2' fill='%2314161a'/%3E%3C/svg%3E";
+    document.head.appendChild(ic);
+  }
+  /* Logo: dönen küp + "Okumalar" harfleri sırayla döner; fare üstündeyken küp ona doğru eğilir */
+  [].forEach.call(document.querySelectorAll('.sm-mark'),function(m){
+    if(m.classList.contains('on'))return;
+    m.innerHTML='<span class="sm-tilt"><span class="sm-cube"><i class="f1"></i><i class="f2"></i><i class="f3"></i><i class="f4"></i><i class="f5"></i><i class="f6"></i></span></span>';
+    m.classList.add('on');
+  });
+  [].forEach.call(document.querySelectorAll('.sm-name'),function(n){
+    if(n.querySelector('.ch'))return;
+    var t=n.textContent,cut=t.indexOf(' ')+1,h='';
+    for(var i=0;i<t.length;i++)h+='<span class="ch'+(i>=cut&&cut>0?' fl':'')+'" style="--n:'+(i-cut)+'">'+t[i].replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</span>';
+    n.setAttribute('aria-label',t);n.innerHTML=h;
+  });
+  var brand=top.querySelector('.sm-brand'),mk=top.querySelector('.sm-mark');
+  if(brand&&mk&&matchMedia('(hover:hover)').matches){
+    brand.addEventListener('pointermove',function(e){var r=brand.getBoundingClientRect();mk.style.setProperty('--rx',((e.clientX-r.left)/r.width-.5).toFixed(3));mk.style.setProperty('--ry',((e.clientY-r.top)/r.height-.5).toFixed(3))});
+    brand.addEventListener('pointerleave',function(){mk.style.setProperty('--rx',0);mk.style.setProperty('--ry',0)});
+  }
   var rnd=top.querySelector('.sm-rnd');
   if(!rnd||document.body.classList.contains('sabah'))return; /* ana sayfa kendi listesinden seçer */
   var here=location.pathname.split('/').pop();
