@@ -554,8 +554,11 @@ html{scroll-padding-top:86px}
 @media (max-width:420px){.sm-brand{gap:9px}.sm-brand .sm-name{font-size:18px;white-space:nowrap}.sm-nav .sm-rnd{font-size:13px;padding:8px 10px;gap:6px;white-space:nowrap}}
 
 /* Konu: renkli kare + koyu yazı */
-.sm-k{display:inline-flex;align-items:center;gap:6px;font:700 10.5px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:inherit}
-.sm-k::before{content:"";flex:none;width:9px;height:9px;background:var(--kc,var(--faint))}
+/* Konu etiketi: sakin, küçük harf, ince; renkli kare konu rengini taşır */
+.sm-k{display:inline-flex;align-items:center;gap:6px;font:500 12px/1.2 var(--sans);letter-spacing:0;text-transform:none;color:var(--muted)}
+.sm-k::before{content:"";flex:none;width:7px;height:7px;background:var(--kc,var(--faint))}
+.sm-panel .sm-k,.sm-rs .sm-k{color:inherit;opacity:.85}
+.sm-topics .sm-k{color:var(--ink);font-size:13px}
 .sm-tags{display:flex;gap:6px 14px;flex-wrap:wrap}
 .sm-ph{position:relative;margin:0;overflow:hidden;background:var(--line)}
 .sm-ph img{display:block;width:100%;height:100%;object-fit:cover}
@@ -584,10 +587,10 @@ body:not(.home):not(.sm-page) main{max-width:740px;padding:0 22px 80px}
 .hero{display:none}
 .meta{font:500 13px/1.4 var(--sans);margin:34px 0 0;gap:8px 16px}
 .meta>a:first-child{display:none}
-.chip{border-radius:0;padding:0;background:none!important;color:var(--ink)!important;font:700 11px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px}
-.chip.c1::before,.chip.c2::before,.chip.c4::before{content:"";width:9px;height:9px;background:var(--kc,var(--k0))}
+.chip{border-radius:0;padding:0;background:none!important;color:var(--muted)!important;font:500 13px/1.3 var(--sans);letter-spacing:0;text-transform:none;display:inline-flex;align-items:center;gap:6px}
+.chip.c1::before,.chip.c2::before,.chip.c4::before{content:"";width:7px;height:7px;background:var(--kc,var(--k0))}
 .chip.c1{--kc:var(--k0)}.chip.c2{--kc:var(--k1)}.chip.c4{--kc:var(--k3)}
-.chip.c3{color:var(--muted)!important;letter-spacing:.06em}
+.chip.c3{color:var(--muted)!important;letter-spacing:0}
 h1{font:400 clamp(31px,1.1rem + 2.8vw,48px)/1.1 var(--head);letter-spacing:-.01em;margin:14px 0 24px}
 h2{font:400 clamp(23px,1rem + 1vw,28px)/1.22 var(--head);letter-spacing:-.005em;margin:56px 0 14px}
 h2::before{width:40px;height:6px;margin-bottom:18px;background:var(--sun)}
