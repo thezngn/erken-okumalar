@@ -533,7 +533,11 @@ a:hover{text-decoration-thickness:4px;color:var(--ink)}
 .sm-name .ch.fl{transform-origin:50% 55%;animation:sm-flip 12s cubic-bezier(.7,0,.25,1) infinite;animation-delay:calc(var(--n)*70ms)}
 @keyframes sm-flip{0%,19%{transform:rotateX(0)}24%,100%{transform:rotateX(360deg)}}
 @media (max-width:420px){.sm-mark{font-size:30px}}
-@media (prefers-reduced-motion:reduce){.sm-cube,.sm-name .ch{animation:none!important}}
+/* "Hareketi azalt" açık olanlarda da küp yavaşça döner (sahibinin kararı, 1 Aralık 2026); harf taklaları ve büyük efektler durur. */
+@media (prefers-reduced-motion:reduce){
+ html body .sm-mark .sm-cube{animation:sm-turn 20s cubic-bezier(.65,0,.35,1) infinite!important}
+ html body .sm-name .ch{animation:none!important}
+}
 .sm-nav{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;font-size:14.5px}
 .sm-nav a{color:var(--muted);text-decoration:none}
 .sm-nav a:hover,.sm-nav a[aria-current="page"]{color:var(--ink)}
