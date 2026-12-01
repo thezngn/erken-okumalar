@@ -120,6 +120,8 @@ hr.sm-rv{transform:scaleX(0);transition:transform 1s cubic-bezier(.77,0,.18,1),o
 @media (max-width:680px){
  .sm-today{margin-top:10px}
  .sm-prev{grid-template-columns:minmax(0,1fr)}
+ /* Telefonda Rastgele kartı bugünün okumasının hemen altında */
+ .sm-rc{order:-1}
  .sm-rs{grid-template-columns:118px minmax(0,1fr);gap:14px}
  .sm-rs .sm-ph{aspect-ratio:1}
  .sm-pc{grid-template-columns:118px minmax(0,1fr)}
