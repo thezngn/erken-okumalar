@@ -1,362 +1,372 @@
 [
-  {
-    "file": "guc-bankasi-devre-karti.jpg",
-    "url": "https://images.unsplash.com/photo-1774977870183-b2d62245b543?fm=jpg&q=80&w=1600&auto=format&fit=crop",
-    "page": "https://unsplash.com/photos/close-up-of-an-open-power-bank-circuit-board-eSeXSD0PEOQ",
-    "author": "Adhitya Sibikumar",
-    "source": "Unsplash",
-    "license": "Unsplash License (sayfada: Free to use under the Unsplash License)",
-    "verified": "2026-11-10",
-    "used_in": "kongo-okuma.html"
-  },
-  {
-    "file": "acik-ocak-maden.jpg",
-    "url": "https://images.pexels.com/photos/2892618/pexels-photo-2892618.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/mining-excavation-on-a-mountain-2892618/",
-    "author": "Vlad Chețan",
-    "source": "Pexels",
-    "license": "Pexels License (ticari kullanım serbest, atıf zorunlu değil)",
-    "verified": "2026-11-10",
-    "used_in": "kongo-okuma.html"
-  },
-  {
-    "file": "dolmabahce-sarayi.jpg",
-    "url": "https://images.unsplash.com/photo-1566051102155-bf0e5ad5a345?fm=jpg&q=80&w=1600&auto=format&fit=crop",
-    "page": "https://unsplash.com/photos/dolmabahce-palace-istanbul-turkey-yNehONgZnlI",
-    "author": "Damla Özkan",
-    "source": "Unsplash",
-    "license": "Unsplash License (sayfada: Free to use under the Unsplash License)",
-    "verified": "2026-11-10",
-    "used_in": "ataturk-10-kasim-ortadogu.html"
-  },
-  {
-    "file": "mekanik-saat-disliler.jpg",
-    "url": "https://images.pexels.com/photos/34182730/pexels-photo-34182730.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/close-up-of-intricate-mechanical-watch-gears-34182730/",
-    "author": "Hoàng Anh Nguyễn",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
-    "verified": "2026-11-10",
-    "used_in": "quartz-krizi.html (taslak)"
-  },
-  {
-    "file": "daktilo-harfler.jpg",
-    "url": "https://images.pexels.com/photos/7871270/pexels-photo-7871270.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/rows-of-letters-on-old-fashioned-typewriter-7871270/",
-    "author": "Saliha Sevim",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
-    "verified": "2026-11-10",
-    "used_in": "1-kasim-harf-devrimi (taslak)"
-  },
-  {
-    "file": "kudus-havadan.jpg",
-    "url": "https://images.pexels.com/photos/7744325/pexels-photo-7744325.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/aerial-view-of-city-of-jerusalem-7744325/",
-    "author": "Kevin (vuzeca)",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
-    "verified": "2026-11-10",
-    "used_in": "2-kasim-balfour (taslak)"
-  },
-  {
-    "file": "roket-firlatma.jpg",
-    "url": "https://images.pexels.com/photos/23764/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/rocket-launch-liftoff-long-exposure-23764/",
-    "author": "SpaceX",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
-    "verified": "2026-11-10",
-    "used_in": "3-kasim-laika (taslak)"
-  },
-  {
-    "file": "budapeste-parlamento.jpg",
-    "url": "https://images.pexels.com/photos/15861035/pexels-photo-15861035.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/hungarian-parliament-building-15861035/",
-    "author": "Roxana Costea",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
-    "verified": "2026-11-10",
-    "used_in": "4-kasim-macar (taslak)"
-  },
-  {
-    "file": "westminster-big-ben.jpg",
-    "url": "https://images.pexels.com/photos/3071145/pexels-photo-3071145.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/palace-of-westminster-and-big-ben-london-england-3071145/",
-    "author": "Georg (georgmp4)",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
-    "verified": "2026-11-10",
-    "used_in": "5-kasim-barut (taslak)"
-  },
-  {
-    "file": "ponte-vecchio.jpg",
-    "url": "https://images.pexels.com/photos/19398820/pexels-photo-19398820.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/silhouetted-ponte-vecchio-over-the-arno-at-sunset-florence-italy-19398820/",
-    "author": "Mehmet Turgut Kirkgoz",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
-    "verified": "2026-11-10",
-    "used_in": "6-kasim-banka (taslak)"
-  },
-  {
-    "file": "kis-sarayi.jpg",
-    "url": "https://images.pexels.com/photos/5146445/pexels-photo-5146445.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/the-winter-palace-in-st-petersburg-russia-5146445/",
-    "author": "Max Avans",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
-    "verified": "2026-11-10",
-    "used_in": "7-kasim-ekim-devrimi (taslak)"
-  },
-  {
-    "file": "kum-saati.jpg",
-    "url": "https://images.pexels.com/photos/1178683/pexels-photo-1178683.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/hourglass-on-brown-wooden-frame-1178683/",
-    "author": "Mike (mike-468229)",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
-    "verified": "2026-11-10",
-    "used_in": "8-kasim-erteleme (taslak)"
-  },
-  {
-    "file": "italya-sokak.jpg",
-    "url": "https://images.pexels.com/photos/20628911/pexels-photo-20628911.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/view-of-a-cobblestone-alley-between-apartment-buildings-in-an-italian-city-20628911/",
-    "author": "Alina Chernii (alina-chernii-682289345)",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free to use)",
-    "verified": "2026-11-10",
-    "used_in": "italya-ekonomisi"
-  },
-  {
-    "file": "abakus.jpg",
-    "url": "https://images.pexels.com/photos/7188764/pexels-photo-7188764.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/close-up-photo-of-abacus-7188764/",
-    "author": "Eren Li (eren-li)",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free to use)",
-    "verified": "2026-11-12",
-    "used_in": "sifir-yolculugu"
-  },
-  {
-    "file": "gunluk-pencere.jpg",
-    "url": "https://images.pexels.com/photos/37323039/pexels-photo-37323039.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/open-journal-on-wooden-table-by-a-window-37323039/",
-    "author": "Letícia Alvares",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free to use)",
-    "verified": "2026-11-12",
-    "used_in": "derin-calisma"
-  },
-  {
-    "file": "bozuk-para-saat.jpg",
-    "url": "https://images.pexels.com/photos/128867/coins-currency-investment-insurance-128867.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/selective-focus-photo-of-stacked-coins-128867/",
-    "author": "Pixabay (Pexels yükleyicisi)",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free)",
-    "verified": "2026-11-13",
-    "used_in": "kuresel-borc"
-  },
-  {
-    "file": "knossos-boga-freski.jpg",
-    "url": "https://images.pexels.com/photos/19153766/pexels-photo-19153766.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/ancient-minoan-bull-leaping-fresco-in-knossos-palace-crete-greece-19153766/",
-    "author": "Gu Bra",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
-    "verified": "2026-11-14",
-    "used_in": "avrupa-adi"
-  },
-  {
-    "file": "yatak-sabah-isigi.jpg",
-    "url": "https://images.pexels.com/photos/10061393/pexels-photo-10061393.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/a-bed-with-white-pillow-and-creased-linen-10061393/",
-    "author": "cottonbro studio",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
-    "verified": "2026-11-14",
-    "used_in": "uyku-ve-ogrenme"
-  },
-  {
-    "file": "hamburg-liman-konteyner.jpg",
-    "url": "https://images.pexels.com/photos/29278107/pexels-photo-29278107.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/panoramic-view-of-hamburg-container-terminal-29278107/",
-    "author": "Wolfgang Weiser",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
-    "verified": "2026-11-14",
-    "used_in": "almanya-ekonomisi"
-  },
-  {
-    "file": "samanyolu-gece-gokyuzu.jpg",
-    "url": "https://images.pexels.com/photos/433155/pexels-photo-433155.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/milky-way-galaxy-433155/",
-    "author": "Pixabay",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
-    "verified": "2026-11-15",
-    "used_in": "boltzmann-beyni"
-  },
-  {
-    "file": "maras-tuz-havuzlari.jpg",
-    "url": "https://images.pexels.com/photos/38244569/pexels-photo-38244569.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/aerial-view-of-salt-pans-in-maras-peru-38244569/",
-    "author": "Juan Carlos Quispe Pumayali",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
-    "verified": "2026-11-15",
-    "used_in": "maas-ve-tuz"
-  },
-  {
-    "file": "porsche-911-on-cephe.jpg",
-    "url": "https://images.pexels.com/photos/6166025/pexels-photo-6166025.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/black-and-silver-porsche-911-6166025/",
-    "author": "Khalid Satvilker",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
-    "verified": "2026-11-20",
-    "used_in": "porsche-911"
-  },
-  {
-    "file": "antika-pusula.jpg",
-    "url": "https://images.pexels.com/photos/6593988/pexels-photo-6593988.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/vintage-compass-6593988/",
-    "author": "Jaiju Jacob",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
-    "verified": "2026-11-20",
-    "used_in": "boylam-ve-kronometre"
-  },
-  {
-    "file": "veri-merkezi-koridor.jpg",
-    "url": "https://images.pexels.com/photos/4508751/pexels-photo-4508751.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/server-racks-on-data-center-4508751/",
-    "author": "Brett Sayles",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
-    "verified": "2026-11-20",
-    "used_in": "veri-merkezleri-elektrik"
-  },
-  {
-    "file": "venedik-kanal.jpg",
-    "url": "https://images.pexels.com/photos/20284352/pexels-photo-20284352.jpeg",
-    "page": "https://www.pexels.com/photo/empty-gondola-on-a-canal-in-venice-20284352/",
-    "author": "Gonzalo Facello",
-    "source": "Pexels",
-    "license": "Pexels License (ticari kullanım serbest, atıf zorunlu değil)",
-    "verified": "2026-11-22",
-    "used_in": "venedik-cumhuriyeti.html"
-  },
-  {
-    "file": "paris-eyfel-havadan.jpg",
-    "url": "https://images.pexels.com/photos/1308940/pexels-photo-1308940.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://pexels.com/photo/1308940",
-    "author": "Chris Molloy",
-    "source": "Pexels",
-    "license": "Pexels License (ticari kullanım serbest, atıf zorunlu değil)",
-    "verified": "2026-11-22",
-    "used_in": "fransa-ekonomisi.html"
-  },
-  {
-    "file": "kahve-cekirdekleri.jpg",
-    "url": "https://images.pexels.com/photos/773958/pexels-photo-773958.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/close-up-photography-of-roasted-coffee-beans-773958/",
-    "author": "Adam Lukac",
-    "source": "Pexels",
-    "license": "Pexels License (ticari kullanım serbest, atıf zorunlu değil)",
-    "verified": "2026-11-22",
-    "used_in": "kahve-kelime-yolculugu.html"
-  },
-  {
-    "file": "voyager-samanyolu-sokak-lambasi.jpg",
-    "url": "https://images.pexels.com/photos/2498533/pexels-photo-2498533.jpeg",
-    "page": "https://www.pexels.com/photo/2498533",
-    "author": "Guillaume Meurice",
-    "source": "Pexels",
-    "license": "Pexels License (ticari kullanım serbest, atıf zorunlu değil)",
-    "verified": "2026-11-22",
-    "used_in": "voyager-yolculugu.html"
-  },
-  {
-    "file": "mclaren-benzeri-sari-spor-otomobil.jpg",
-    "url": "https://images.unsplash.com/photo-1725199294836-d48bc3804281?fm=jpg&q=80&w=1600&auto=format&fit=crop",
-    "page": "https://unsplash.com/photos/a-yellow-sports-car-parked-in-a-garage-O_gYw3deB6U",
-    "author": "Mathew Antony",
-    "source": "Unsplash",
-    "license": "Unsplash License (sayfada: Free to use under the Unsplash License)",
-    "verified": "2026-11-22",
-    "used_in": "mclaren-f1.html"
-  },
-  {
-    "file": "kuzey-deniz-yolu-buzkiran.jpg",
-    "url": "https://images.pexels.com/photos/35874549/pexels-photo-35874549/free-photo-of-icebreaker-ship-navigates-arctic-waters-at-sunset.jpeg",
-    "page": "https://pexels.com/photo/30148726",
-    "author": "DOĞRULANAMADI",
-    "source": "Pexels",
-    "license": "Pexels License (sayfada Free to use)",
-    "verified": "2026-11-22",
-    "used_in": "kuzey-deniz-yolu.html"
-  },
-  {
-    "file": "yol-ayrimi-tabelasi.jpg",
-    "url": "https://images.pexels.com/photos/4922023/pexels-photo-4922023.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/a-yellow-and-black-cross-road-ahead-sign-4922023/",
-    "author": "Ekaterina Belinskaya",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
-    "verified": "2026-11-22",
-    "used_in": "karar-yorgunlugu"
-  },
-  {
-    "file": "aliskanlik-takvim.jpg",
-    "url": "https://images.pexels.com/photos/7059605/pexels-photo-7059605.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/paper-calendar-with-months-and-days-in-sunbeam-7059605/",
-    "author": "Nothing Ahead",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
-    "verified": "2026-11-29",
-    "used_in": "aliskanlik-21-gun"
-  },
-  {
-    "file": "dubrovnik-eski-sehir.jpg",
-    "url": "https://images.pexels.com/photos/6072869/pexels-photo-6072869.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/aerial-view-of-the-old-city-of-dubrovnik-croatia-near-blue-sea-6072869/",
-    "author": "Nikolett Emmert",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
-    "verified": "2026-11-29",
-    "used_in": "dubrovnik-ragusa"
-  },
-  {
-    "file": "valencia-sanat-bilim-sehri.jpg",
-    "url": "https://images.pexels.com/photos/4393793/pexels-photo-4393793.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/modern-colonnade-of-city-of-arts-and-science-in-valencia-in-spain-4393793/",
-    "author": "Stas Knop",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
-    "verified": "2026-11-29",
-    "used_in": "ispanya-ekonomisi"
-  },
-  {
-    "file": "su-carki-ren-selalesi.jpg",
-    "url": "https://images.pexels.com/photos/33635237/pexels-photo-33635237.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "page": "https://www.pexels.com/photo/historic-water-wheel-by-rhine-falls-in-switzerland-33635237/",
-    "author": "Jean-Paul Wettstein",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
-    "verified": "2026-12-01",
-    "used_in": "yunus-emre-dolap"
-  },
-  {
-    "file": "cay-bahcesi-sisli-sabah.jpg",
-    "url": "https://images.pexels.com/photos/33464395/pexels-photo-33464395.jpeg?auto=compress&cs=tinysrgb&w=2400",
-    "page": "https://www.pexels.com/photo/serene-green-tea-plantations-on-rolling-hills-33464395/",
-    "author": "Duc Nguyen",
-    "source": "Pexels",
-    "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
-    "verified": "2026-12-01",
-    "used_in": "cay-cha-te"
-  }
+ {
+  "file": "guc-bankasi-devre-karti.jpg",
+  "url": "https://images.unsplash.com/photo-1774977870183-b2d62245b543?fm=jpg&q=80&w=1600&auto=format&fit=crop",
+  "page": "https://unsplash.com/photos/close-up-of-an-open-power-bank-circuit-board-eSeXSD0PEOQ",
+  "author": "Adhitya Sibikumar",
+  "source": "Unsplash",
+  "license": "Unsplash License (sayfada: Free to use under the Unsplash License)",
+  "verified": "2026-11-10",
+  "used_in": "kongo-okuma.html"
+ },
+ {
+  "file": "acik-ocak-maden.jpg",
+  "url": "https://images.pexels.com/photos/2892618/pexels-photo-2892618.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/mining-excavation-on-a-mountain-2892618/",
+  "author": "Vlad Chețan",
+  "source": "Pexels",
+  "license": "Pexels License (ticari kullanım serbest, atıf zorunlu değil)",
+  "verified": "2026-11-10",
+  "used_in": "kongo-okuma.html"
+ },
+ {
+  "file": "dolmabahce-sarayi.jpg",
+  "url": "https://images.unsplash.com/photo-1566051102155-bf0e5ad5a345?fm=jpg&q=80&w=1600&auto=format&fit=crop",
+  "page": "https://unsplash.com/photos/dolmabahce-palace-istanbul-turkey-yNehONgZnlI",
+  "author": "Damla Özkan",
+  "source": "Unsplash",
+  "license": "Unsplash License (sayfada: Free to use under the Unsplash License)",
+  "verified": "2026-11-10",
+  "used_in": "ataturk-10-kasim-ortadogu.html"
+ },
+ {
+  "file": "mekanik-saat-disliler.jpg",
+  "url": "https://images.pexels.com/photos/34182730/pexels-photo-34182730.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/close-up-of-intricate-mechanical-watch-gears-34182730/",
+  "author": "Hoàng Anh Nguyễn",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
+  "verified": "2026-11-10",
+  "used_in": "quartz-krizi.html (taslak)"
+ },
+ {
+  "file": "daktilo-harfler.jpg",
+  "url": "https://images.pexels.com/photos/7871270/pexels-photo-7871270.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/rows-of-letters-on-old-fashioned-typewriter-7871270/",
+  "author": "Saliha Sevim",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
+  "verified": "2026-11-10",
+  "used_in": "1-kasim-harf-devrimi (taslak)"
+ },
+ {
+  "file": "kudus-havadan.jpg",
+  "url": "https://images.pexels.com/photos/7744325/pexels-photo-7744325.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/aerial-view-of-city-of-jerusalem-7744325/",
+  "author": "Kevin (vuzeca)",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
+  "verified": "2026-11-10",
+  "used_in": "2-kasim-balfour (taslak)"
+ },
+ {
+  "file": "roket-firlatma.jpg",
+  "url": "https://images.pexels.com/photos/23764/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/rocket-launch-liftoff-long-exposure-23764/",
+  "author": "SpaceX",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
+  "verified": "2026-11-10",
+  "used_in": "3-kasim-laika (taslak)"
+ },
+ {
+  "file": "budapeste-parlamento.jpg",
+  "url": "https://images.pexels.com/photos/15861035/pexels-photo-15861035.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/hungarian-parliament-building-15861035/",
+  "author": "Roxana Costea",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
+  "verified": "2026-11-10",
+  "used_in": "4-kasim-macar (taslak)"
+ },
+ {
+  "file": "westminster-big-ben.jpg",
+  "url": "https://images.pexels.com/photos/3071145/pexels-photo-3071145.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/palace-of-westminster-and-big-ben-london-england-3071145/",
+  "author": "Georg (georgmp4)",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
+  "verified": "2026-11-10",
+  "used_in": "5-kasim-barut (taslak)"
+ },
+ {
+  "file": "ponte-vecchio.jpg",
+  "url": "https://images.pexels.com/photos/19398820/pexels-photo-19398820.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/silhouetted-ponte-vecchio-over-the-arno-at-sunset-florence-italy-19398820/",
+  "author": "Mehmet Turgut Kirkgoz",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
+  "verified": "2026-11-10",
+  "used_in": "6-kasim-banka (taslak)"
+ },
+ {
+  "file": "kis-sarayi.jpg",
+  "url": "https://images.pexels.com/photos/5146445/pexels-photo-5146445.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/the-winter-palace-in-st-petersburg-russia-5146445/",
+  "author": "Max Avans",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
+  "verified": "2026-11-10",
+  "used_in": "7-kasim-ekim-devrimi (taslak)"
+ },
+ {
+  "file": "kum-saati.jpg",
+  "url": "https://images.pexels.com/photos/1178683/pexels-photo-1178683.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/hourglass-on-brown-wooden-frame-1178683/",
+  "author": "Mike (mike-468229)",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free, under the Pexels license)",
+  "verified": "2026-11-10",
+  "used_in": "8-kasim-erteleme (taslak)"
+ },
+ {
+  "file": "italya-sokak.jpg",
+  "url": "https://images.pexels.com/photos/20628911/pexels-photo-20628911.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/view-of-a-cobblestone-alley-between-apartment-buildings-in-an-italian-city-20628911/",
+  "author": "Alina Chernii (alina-chernii-682289345)",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free to use)",
+  "verified": "2026-11-10",
+  "used_in": "italya-ekonomisi"
+ },
+ {
+  "file": "abakus.jpg",
+  "url": "https://images.pexels.com/photos/7188764/pexels-photo-7188764.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/close-up-photo-of-abacus-7188764/",
+  "author": "Eren Li (eren-li)",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free to use)",
+  "verified": "2026-11-12",
+  "used_in": "sifir-yolculugu"
+ },
+ {
+  "file": "gunluk-pencere.jpg",
+  "url": "https://images.pexels.com/photos/37323039/pexels-photo-37323039.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/open-journal-on-wooden-table-by-a-window-37323039/",
+  "author": "Letícia Alvares",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free to use)",
+  "verified": "2026-11-12",
+  "used_in": "derin-calisma"
+ },
+ {
+  "file": "bozuk-para-saat.jpg",
+  "url": "https://images.pexels.com/photos/128867/coins-currency-investment-insurance-128867.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/selective-focus-photo-of-stacked-coins-128867/",
+  "author": "Pixabay (Pexels yükleyicisi)",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım, atıf zorunlu değil; sayfada: Free)",
+  "verified": "2026-11-13",
+  "used_in": "kuresel-borc"
+ },
+ {
+  "file": "knossos-boga-freski.jpg",
+  "url": "https://images.pexels.com/photos/19153766/pexels-photo-19153766.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/ancient-minoan-bull-leaping-fresco-in-knossos-palace-crete-greece-19153766/",
+  "author": "Gu Bra",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-11-14",
+  "used_in": "avrupa-adi"
+ },
+ {
+  "file": "yatak-sabah-isigi.jpg",
+  "url": "https://images.pexels.com/photos/10061393/pexels-photo-10061393.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/a-bed-with-white-pillow-and-creased-linen-10061393/",
+  "author": "cottonbro studio",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-11-14",
+  "used_in": "uyku-ve-ogrenme"
+ },
+ {
+  "file": "hamburg-liman-konteyner.jpg",
+  "url": "https://images.pexels.com/photos/29278107/pexels-photo-29278107.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/panoramic-view-of-hamburg-container-terminal-29278107/",
+  "author": "Wolfgang Weiser",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-11-14",
+  "used_in": "almanya-ekonomisi"
+ },
+ {
+  "file": "samanyolu-gece-gokyuzu.jpg",
+  "url": "https://images.pexels.com/photos/433155/pexels-photo-433155.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/milky-way-galaxy-433155/",
+  "author": "Pixabay",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-11-15",
+  "used_in": "boltzmann-beyni"
+ },
+ {
+  "file": "maras-tuz-havuzlari.jpg",
+  "url": "https://images.pexels.com/photos/38244569/pexels-photo-38244569.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/aerial-view-of-salt-pans-in-maras-peru-38244569/",
+  "author": "Juan Carlos Quispe Pumayali",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-11-15",
+  "used_in": "maas-ve-tuz"
+ },
+ {
+  "file": "porsche-911-on-cephe.jpg",
+  "url": "https://images.pexels.com/photos/6166025/pexels-photo-6166025.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/black-and-silver-porsche-911-6166025/",
+  "author": "Khalid Satvilker",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-11-20",
+  "used_in": "porsche-911"
+ },
+ {
+  "file": "antika-pusula.jpg",
+  "url": "https://images.pexels.com/photos/6593988/pexels-photo-6593988.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/vintage-compass-6593988/",
+  "author": "Jaiju Jacob",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-11-20",
+  "used_in": "boylam-ve-kronometre"
+ },
+ {
+  "file": "veri-merkezi-koridor.jpg",
+  "url": "https://images.pexels.com/photos/4508751/pexels-photo-4508751.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/server-racks-on-data-center-4508751/",
+  "author": "Brett Sayles",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-11-20",
+  "used_in": "veri-merkezleri-elektrik"
+ },
+ {
+  "file": "venedik-kanal.jpg",
+  "url": "https://images.pexels.com/photos/20284352/pexels-photo-20284352.jpeg",
+  "page": "https://www.pexels.com/photo/empty-gondola-on-a-canal-in-venice-20284352/",
+  "author": "Gonzalo Facello",
+  "source": "Pexels",
+  "license": "Pexels License (ticari kullanım serbest, atıf zorunlu değil)",
+  "verified": "2026-11-22",
+  "used_in": "venedik-cumhuriyeti.html"
+ },
+ {
+  "file": "paris-eyfel-havadan.jpg",
+  "url": "https://images.pexels.com/photos/1308940/pexels-photo-1308940.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://pexels.com/photo/1308940",
+  "author": "Chris Molloy",
+  "source": "Pexels",
+  "license": "Pexels License (ticari kullanım serbest, atıf zorunlu değil)",
+  "verified": "2026-11-22",
+  "used_in": "fransa-ekonomisi.html"
+ },
+ {
+  "file": "kahve-cekirdekleri.jpg",
+  "url": "https://images.pexels.com/photos/773958/pexels-photo-773958.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/close-up-photography-of-roasted-coffee-beans-773958/",
+  "author": "Adam Lukac",
+  "source": "Pexels",
+  "license": "Pexels License (ticari kullanım serbest, atıf zorunlu değil)",
+  "verified": "2026-11-22",
+  "used_in": "kahve-kelime-yolculugu.html"
+ },
+ {
+  "file": "voyager-samanyolu-sokak-lambasi.jpg",
+  "url": "https://images.pexels.com/photos/2498533/pexels-photo-2498533.jpeg",
+  "page": "https://www.pexels.com/photo/2498533",
+  "author": "Guillaume Meurice",
+  "source": "Pexels",
+  "license": "Pexels License (ticari kullanım serbest, atıf zorunlu değil)",
+  "verified": "2026-11-22",
+  "used_in": "voyager-yolculugu.html"
+ },
+ {
+  "file": "mclaren-benzeri-sari-spor-otomobil.jpg",
+  "url": "https://images.unsplash.com/photo-1725199294836-d48bc3804281?fm=jpg&q=80&w=1600&auto=format&fit=crop",
+  "page": "https://unsplash.com/photos/a-yellow-sports-car-parked-in-a-garage-O_gYw3deB6U",
+  "author": "Mathew Antony",
+  "source": "Unsplash",
+  "license": "Unsplash License (sayfada: Free to use under the Unsplash License)",
+  "verified": "2026-11-22",
+  "used_in": "mclaren-f1.html"
+ },
+ {
+  "file": "kuzey-deniz-yolu-buzkiran.jpg",
+  "url": "https://images.pexels.com/photos/35874549/pexels-photo-35874549/free-photo-of-icebreaker-ship-navigates-arctic-waters-at-sunset.jpeg",
+  "page": "https://pexels.com/photo/30148726",
+  "author": "DOĞRULANAMADI",
+  "source": "Pexels",
+  "license": "Pexels License (sayfada Free to use)",
+  "verified": "2026-11-22",
+  "used_in": "kuzey-deniz-yolu.html"
+ },
+ {
+  "file": "yol-ayrimi-tabelasi.jpg",
+  "url": "https://images.pexels.com/photos/4922023/pexels-photo-4922023.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/a-yellow-and-black-cross-road-ahead-sign-4922023/",
+  "author": "Ekaterina Belinskaya",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-11-22",
+  "used_in": "karar-yorgunlugu"
+ },
+ {
+  "file": "aliskanlik-takvim.jpg",
+  "url": "https://images.pexels.com/photos/7059605/pexels-photo-7059605.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/paper-calendar-with-months-and-days-in-sunbeam-7059605/",
+  "author": "Nothing Ahead",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-11-29",
+  "used_in": "aliskanlik-21-gun"
+ },
+ {
+  "file": "dubrovnik-eski-sehir.jpg",
+  "url": "https://images.pexels.com/photos/6072869/pexels-photo-6072869.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/aerial-view-of-the-old-city-of-dubrovnik-croatia-near-blue-sea-6072869/",
+  "author": "Nikolett Emmert",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-11-29",
+  "used_in": "dubrovnik-ragusa"
+ },
+ {
+  "file": "valencia-sanat-bilim-sehri.jpg",
+  "url": "https://images.pexels.com/photos/4393793/pexels-photo-4393793.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/modern-colonnade-of-city-of-arts-and-science-in-valencia-in-spain-4393793/",
+  "author": "Stas Knop",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-11-29",
+  "used_in": "ispanya-ekonomisi"
+ },
+ {
+  "file": "su-carki-ren-selalesi.jpg",
+  "url": "https://images.pexels.com/photos/33635237/pexels-photo-33635237.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "page": "https://www.pexels.com/photo/historic-water-wheel-by-rhine-falls-in-switzerland-33635237/",
+  "author": "Jean-Paul Wettstein",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "yunus-emre-dolap"
+ },
+ {
+  "file": "cay-bahcesi-sisli-sabah.jpg",
+  "url": "https://images.pexels.com/photos/33464395/pexels-photo-33464395.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/serene-green-tea-plantations-on-rolling-hills-33464395/",
+  "author": "Duc Nguyen",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "cay-cha-te"
+ },
+ {
+  "file": "yildizli-gece-orman.jpg",
+  "url": "https://images.pexels.com/photos/2007677/pexels-photo-2007677.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/2007677",
+  "author": "Ansari Kotb",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "pluton-gezegen-degil"
+ }
 ]
