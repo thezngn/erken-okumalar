@@ -388,5 +388,35 @@
   "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
   "verified": "2026-12-01",
   "used_in": "bitcoin-elektrik"
+ },
+ {
+  "file": "ahsap-gemi-gun-batimi.jpg",
+  "url": "https://images.pexels.com/photos/4347768/pexels-photo-4347768.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/wooden-ship-sailing-in-ocean-during-amazing-sunset-4347768/",
+  "author": "ArtHouse Studio",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "theseus-gemisi"
+ },
+ {
+  "file": "radyo-teleskop-dizisi.jpg",
+  "url": "https://images.pexels.com/photos/5032708/pexels-photo-5032708.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/very-large-array-observation-facility-in-new-mexico-usa-5032708/",
+  "author": "braincontour",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "fermi-paradoksu"
+ },
+ {
+  "file": "kinderdijk-yel-degirmenleri.jpg",
+  "url": "https://images.pexels.com/photos/12694568/pexels-photo-12694568.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/windmills-near-body-of-water-12694568/",
+  "author": "Alexander Popovkin",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "hollanda-ekonomisi"
  }
 ]

@@ -284,5 +284,44 @@
   "date_card": "6 Aralık 2026",
   "pub": "2026-12-06T04:45:00Z",
   "rfc": "Sun, 06 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "theseus-gemisi",
+  "file": "yayin/theseus-gemisi.html",
+  "title": "Theseus’un Gemisi: Bütün Parçaları Değişen Şey Hâlâ Aynı Şey mi?",
+  "desc": "Theseus’un Gemisi paradoksu: Plutarkhos’un anlatısı, Hobbes’un ikinci gemisi, Aristoteles’ten Geach’e önerilen cevaplar ve kaynakların çelişen yerleri.",
+  "tags": [
+   "Felsefe",
+   "Tarih"
+  ],
+  "date_card": "7 Aralık 2026",
+  "pub": "2026-12-07T04:45:00Z",
+  "rfc": "Mon, 07 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "fermi-paradoksu",
+  "file": "yayin/fermi-paradoksu.html",
+  "title": "Fermi Paradoksu: Herkes Nerede? Belirsizliği Hesaba Katınca Ne Değişiyor?",
+  "desc": "Fermi paradoksu, Drake denklemi ve 2018’de Sandberg, Drexler ve Ord’un önerdiği “paradoksu çözme” hesabı: sayılar, itirazlar ve kaynakların çelişen yerleri.",
+  "tags": [
+   "Uzay",
+   "Bilim"
+  ],
+  "date_card": "8 Aralık 2026",
+  "pub": "2026-12-08T04:45:00Z",
+  "rfc": "Tue, 08 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "hollanda-ekonomisi",
+  "file": "yayin/hollanda-ekonomisi.html",
+  "title": "Hollanda Ekonomisi: 18 Milyonluk Ülke, 137,5 Milyar Euroluk Tarım İhracatı ve Dolan Şebeke",
+  "desc": "Hollanda ekonomisi: yüzde 1,6 büyüme, ihracatın payı, AB’nin dördüncü en yüksek kişi başı geliri, şebeke ve konut darboğazları, “Hollanda hastalığı” teriminin kökeni ve kaynakların çelişen yerleri.",
+  "tags": [
+   "Ekonomi",
+   "Siyasi Tarih"
+  ],
+  "date_card": "9 Aralık 2026",
+  "pub": "2026-12-09T04:45:00Z",
+  "rfc": "Wed, 09 Dec 2026 04:45:00 +0000"
  }
 ]
