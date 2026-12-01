@@ -378,5 +378,15 @@
   "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
   "verified": "2026-12-01",
   "used_in": "daytona-paul-newman"
+ },
+ {
+  "file": "madenci-sunucu-rafi.jpg",
+  "url": "https://images.pexels.com/photos/1148820/pexels-photo-1148820.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/close-up-photo-of-mining-rig-1148820/",
+  "author": "panumas nikhomkhai",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "bitcoin-elektrik"
  }
 ]

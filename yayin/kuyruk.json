@@ -271,5 +271,18 @@
   "date_card": "5 Aralık 2026",
   "pub": "2026-12-05T04:45:00Z",
   "rfc": "Sat, 05 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "bitcoin-elektrik",
+  "file": "yayin/bitcoin-elektrik.html",
+  "title": "Bitcoin Madenciliği Ne Kadar Elektrik Harcıyor? Veri Merkezleriyle Yan Yana",
+  "desc": "Bitcoin madenciliğinin elektrik tüketimi (Cambridge 138 ve 190 TWh), veri merkezi rakamlarıyla karşılaştırma, enerji karışımı ve madencilerin yapay zekâya kayışı, kaynaklarıyla.",
+  "tags": [
+   "Teknoloji",
+   "Ekonomi"
+  ],
+  "date_card": "6 Aralık 2026",
+  "pub": "2026-12-06T04:45:00Z",
+  "rfc": "Sun, 06 Dec 2026 04:45:00 +0000"
  }
 ]
