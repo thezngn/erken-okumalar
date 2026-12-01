@@ -348,5 +348,15 @@
     "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
     "verified": "2026-12-01",
     "used_in": "yunus-emre-dolap"
+  },
+  {
+    "file": "cay-bahcesi-sisli-sabah.jpg",
+    "url": "https://images.pexels.com/photos/33464395/pexels-photo-33464395.jpeg?auto=compress&cs=tinysrgb&w=2400",
+    "page": "https://www.pexels.com/photo/serene-green-tea-plantations-on-rolling-hills-33464395/",
+    "author": "Duc Nguyen",
+    "source": "Pexels",
+    "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+    "verified": "2026-12-01",
+    "used_in": "cay-cha-te"
   }
 ]

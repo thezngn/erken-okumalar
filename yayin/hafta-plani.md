@@ -52,3 +52,7 @@ Her gün 07:45 İstanbul (feed pubDate 04:45 UTC) bir Türkçe okuma. Süre: 30 
 ## 1 Aralık kararı (Emrah)
 - Felsefe konulu yazılar da çıkacak (etiket "Felsefe"). Gün/tema ayrımı Emrah'la Pazar sorusunda netleşir.
 - Per 3 Ara: Yunus Emre'nin dolap metaforu (Felsefe, kuyrukta). Çay (cha/te) yazısı buna yer açmak için kaydı, yeni tarih Pazar sorusunda sorulur.
+
+## 1 Aralık kararı 2 (Emrah)
+- Per 3 Ara: Çay (cha/te) kuyrukta. Dolap yazısı (yunus-emre-dolap.html) yayına alınmadı, yayin/ altında hazır bekliyor.
+- Kuyruktaki her yazı yayın saatinde güncel siteyle uyumlu olmalı: yazılar güncel şablonla (araclar/build.py) derlenir, tasarım değişince yayından önce yeniden derlenir. Önizleme dosyasına site.js de gömülür (üst çubuk görünsün diye).
