@@ -1,4 +1,4 @@
-# Claude ile Erken Okumalar: ortak çalışma notu
+# Erken Okumalar: ortak çalışma notu
 
 Bu depo tek gerçek kaynaktır. Hangi oturum (sohbet sekmesi, bulut görevi) çalışırsa çalışsın önce bu dosyayı, sonra yayin/hafta-plani.md dosyasını oku.
 
@@ -11,8 +11,12 @@ Kural: okuma yazıları yalnızca içerik oturumunda yazılır. Altyapı oturumu
 ## Ana sayfa (Sabah Masası, v8)
 - index.html'deki `ol.list` kaynak listedir ve gizlidir; kuyruk betiği yeni `<li>` kartını buraya ekler, arsiv.html de bu listeyi okur. Biçimi değiştirme.
 - Sayfadaki betik listeden üç bölüm kurar: sarı panelde bugünün okuması, altında önceki iki gün, sonra "Önceki sabahlar" (8 satır; konu seçilince o konudaki tüm okumalar). Üst çubukta "Rastgele oku" bugünkü dışındaki tüm okumalardan seçer.
-- Stiller home.css'te (yalnızca index.html yükler). Yazı: Young Serif (başlık) + Figtree (metin). Konu renkleri k0–k5, konular okuma sayısına göre sıralanıp sırayla renk alır.
+- Site adı "Erken Okumalar" (1 Aralık 2026'dan önce "Claude ile Erken Okumalar"). Yeni metinlerde, başlıklarda ve araclar/build.py'de bu ad kullanılır.
+- Ortak görünüm style.css'in sonundaki "v8 Sabah Masası" katmanında: üst çubuk, konu kareleri, okuma sayfası, arşiv ve abone sayfaları. Ana sayfaya özel kısımlar (bugün bloğu ve efektleri) home.css'te. Yazı: Young Serif (başlık) + Figtree (metin). Konu renkleri k0–k5, konular okuma sayısına göre sıralanıp sırayla renk alır; okuma sayfalarında site.js etiketleri aynı renklerle boyar.
+- Okuma sayfalarının üst çubuğunu site.js ekler (sayfada `.sm-top` yoksa); eski `.hero` bandı gizlidir ama sayfada kalmalı (sayaç ona bakıyor).
 - Kapak fotoğrafları kapaklar.json'dan gelir (okuma sayfasındaki ilk `figure.photo` görseli). ensure_og.py her çalıştığında bu dosyayı yeniler; listede olmayan okumanın fotoğrafını sayfa kendisi okuma sayfasından bulur.
+- Kartlar fotoğrafların küçük kopyalarını kullanır: images/kucuk/ (en fazla 900 px). fetch-images.yml yeni fotoğraf indirince scripts/make_thumbs.py ile üretir; küçük kopya yoksa sayfa tam boy fotoğrafa döner.
+- style.css veya site.js değişince tüm sayfalardaki `?v=` değerini birlikte artır (yayin/ altındaki sayfalar dahil).
 - Bulut görevleri: her sabah 07:45'te yayin-kuyrugu.yml iş akışını başlatır; Pazar 10:17'de haftalık konu sorusu gelir.
 
 ## Yayın akışı

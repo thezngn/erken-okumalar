@@ -5,6 +5,7 @@ on:
     paths:
       - "images.json"
       - "scripts/fetch_images.py"
+      - "scripts/make_thumbs.py"
       - ".github/workflows/fetch-images.yml"
   workflow_dispatch:
 
@@ -24,6 +25,12 @@ jobs:
 
       - name: Fotoğrafları indir
         run: python scripts/fetch_images.py
+
+      - name: Küçük kopyaları üret
+        if: always()
+        run: |
+          pip install --quiet pillow
+          python scripts/make_thumbs.py
 
       - name: Yeni dosyaları depoya işle
         run: |

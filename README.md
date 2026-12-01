@@ -1,4 +1,4 @@
-# Claude ile Erken Okumalar
+# Erken Okumalar
 
 **Live site:** https://thezngn.github.io/erken-okumalar
 **Telegram channel:** https://t.me/erkenokumalar · **E-mail:** [subscribe](https://thezngn.github.io/erken-okumalar/abone.html)
@@ -52,7 +52,8 @@ Plain static HTML, CSS and a small shared script on GitHub Pages. No framework, 
 | --- | --- |
 | `style.css` | Shared styles: light theme with a dawn palette, dark theme, phone layout |
 | `home.css` | Home page styles only (Young Serif and Figtree, sun-yellow panel, topic colors) |
-| `kapaklar.json` | Cover photo of each reading for the home page, rebuilt by `scripts/ensure_og.py` |
+| `kapaklar.json` | Cover photo of each reading for the home page and archive, rebuilt by `scripts/ensure_og.py` |
+| `images/kucuk/` | Smaller copies (max 900 px) of the photos, used by the cards; made by `scripts/make_thumbs.py` in the `fetch-images` workflow |
 | `site.js` | Adds the shared parts to every page: the rising sun in the top band of reading pages, the back-to-top button (with a reading-progress ring on reading pages), the share menu at the end of readings (WhatsApp, X, LinkedIn, Telegram, copy link, and the phone's own share sheet), the "Ana sayfaya dön" card and the signature line. Every page must include `<script src="site.js" defer></script>` before `</body>`; the `site-js` workflow adds it if missing |
 | `feed.xml`, `feed.xsl` | Internal feed of all readings. It is not advertised on the site, but the Telegram and e-mail notifications and the home page's "today" summary read it, so every new reading needs a new item here |
 | `images.json` | Photo manifest: URL, author, source, license |

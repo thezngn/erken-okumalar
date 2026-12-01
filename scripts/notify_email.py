@@ -4,7 +4,7 @@ Gerekli gizli ayarlar (GitHub > Settings > Secrets and variables > Actions):
   BREVO_API_KEY       Brevo > SMTP & API > API Keys
   BREVO_LIST_ID       Brevo > Contacts > Lists'teki listenin numarası (#)
   BREVO_SENDER_EMAIL  Brevo'da doğrulanmış gönderici adresi
-İsteğe bağlı: BREVO_SENDER_NAME (varsayılan "Claude ile Erken Okumalar")
+İsteğe bağlı: BREVO_SENDER_NAME (varsayılan "Erken Okumalar")
 
 Anahtarlar yoksa hiçbir şey yapmadan çıkar. Gönderilenler email-notified.json'a yazılır;
 aynı okuma iki kez gitmez. Sayfa henüz yayında değilse ~6 dk bekler.
@@ -18,7 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEY = os.environ.get("BREVO_API_KEY", "").strip()
 LIST = os.environ.get("BREVO_LIST_ID", "").strip()
 SENDER = os.environ.get("BREVO_SENDER_EMAIL", "").strip()
-SENDER_NAME = os.environ.get("BREVO_SENDER_NAME", "").strip() or "Claude ile Erken Okumalar"
+SENDER_NAME = os.environ.get("BREVO_SENDER_NAME", "").strip() or "Erken Okumalar"
 MON = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
 DAY = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"]
 STATE = os.path.join(ROOT, "email-notified.json")

@@ -1,10 +1,27 @@
-/* Okuma sayfası üst bandı: ortada doğan güneş (ana sayfadaki şafakla aynı). */
+/* Ortak üst çubuk (v8): sayfada yoksa ekler. "Rastgele oku" ana sayfadaki listeden seçer;
+   okuma sayfalarında konu etiketlerini ana sayfadaki konu renkleriyle boyar. */
 (function(){
-  var h=document.querySelector('.hero');
-  if(!h||document.body.classList.contains('home')||h.querySelector('.sunbox'))return;
-  h.classList.add('dawn');
-  var s=document.createElement('div');s.className='sunbox';s.setAttribute('aria-hidden','true');
-  s.innerHTML='<div class="sun"></div>';h.appendChild(s);
+  var top=document.querySelector('.sm-top');
+  if(!top){
+    var band=document.createElement('header');band.className='sm-topband';
+    band.innerHTML='<div class="sm-wrap sm-top"><a class="sm-brand" href="index.html"><span class="sm-mark" aria-hidden="true"></span><span class="sm-name">Erken Okumalar</span></a>'+
+      '<nav class="sm-nav" aria-label="Site"><a href="index.html">Bugün</a><a href="arsiv.html">Arşiv</a><a href="abone.html">Abone ol</a>'+
+      '<a class="sm-rnd" href="arsiv.html" title="Rastgele bir okuma aç"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3.5c2 0 3.2 1 4.3 2.8l2.4 4.4c1 1.8 2.3 2.8 4.3 2.8H21"/><path d="M18 14l3 3-3 3"/><path d="M3 17h3.5c1.2 0 2.1-.4 2.8-1.1"/><path d="M15.2 8.1c.7-.7 1.6-1.1 2.8-1.1H21"/><path d="M18 4l3 3-3 3"/></svg>Rastgele oku</a></nav></div>';
+    document.body.insertBefore(band,document.body.firstChild);top=band;
+  }
+  var rnd=top.querySelector('.sm-rnd');
+  if(!rnd||document.body.classList.contains('sabah'))return; /* ana sayfa kendi listesinden seçer */
+  var here=location.pathname.split('/').pop();
+  fetch('index.html',{cache:'no-cache'}).then(function(r){return r.ok?r.text():''}).then(function(t){
+    if(!t)return;
+    var lis=new DOMParser().parseFromString(t,'text/html').querySelectorAll('ol.list > li'),all=[],cnt={};
+    [].forEach.call(lis,function(li){var a=li.querySelector('a');if(!a)return;var tags=[].map.call(li.querySelectorAll('.c1,.c2,.c4'),function(c){return c.textContent.trim()});all.push(a.getAttribute('href'));tags.forEach(function(x){cnt[x]=(cnt[x]||0)+1})});
+    var pool=all.filter(function(h){return h!==here});
+    function pick(){if(pool.length)rnd.href=pool[Math.floor(Math.random()*pool.length)]}
+    pick();rnd.addEventListener('click',function(){setTimeout(pick,0)});
+    var names=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a]||a.localeCompare(b,'tr')});
+    [].forEach.call(document.querySelectorAll('p.meta .chip.c1,p.meta .chip.c2,p.meta .chip.c4'),function(c){var i=names.indexOf(c.textContent.trim());if(i>-1)c.style.setProperty('--kc','var(--k'+(i%6)+')')});
+  }).catch(function(){});
 })();
 /* Başa dön düğmesi (sağ alt). Okuma sayfalarında etrafında okuma ilerlemesi halkası. */
 (function(){
@@ -38,7 +55,7 @@
   if(document.body.classList.contains('home')||document.querySelector('.backhome'))return;
   var m=document.querySelector('main');if(!m)return;
   var a=document.createElement('a');a.className='backhome';a.href='index.html';
-  a.innerHTML='<span class="bh-ar" aria-hidden="true">←</span><span><b>Ana sayfaya dön</b><small>Tüm okumalar, Claude ile Erken Okumalar</small></span>';
+  a.innerHTML='<span class="bh-ar" aria-hidden="true">←</span><span><b>Ana sayfaya dön</b><small>Tüm okumalar, Erken Okumalar</small></span>';
   m.appendChild(a);
 })();
 
@@ -53,7 +70,7 @@
   if(after&&after.parentNode)after.parentNode.insertBefore(p,after.nextSibling);
   else{var m=document.querySelector('main');if(m)m.appendChild(p)}
   var side=document.querySelector('.side');
-  if(side){var q=p.cloneNode(true);q.classList.add('sig-side');q.innerHTML=q.innerHTML.replace(' ile yapıldı · ',' ile yapıldı<br>');side.appendChild(q);p.classList.add('sig-main')}
+  if(side&&!document.querySelector('.sm-top')){var q=p.cloneNode(true);q.classList.add('sig-side');q.innerHTML=q.innerHTML.replace(' ile yapıldı · ',' ile yapıldı<br>');side.appendChild(q);p.classList.add('sig-main')}
 })();
 
 /* Arşiv sayacı boşsa (abone gibi sayfalarda) ana sayfadaki listeden say. */
