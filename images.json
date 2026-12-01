@@ -418,5 +418,45 @@
   "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
   "verified": "2026-12-01",
   "used_in": "hollanda-ekonomisi"
+ },
+ {
+  "file": "lale-tarlasi-mor.jpg",
+  "url": "https://images.pexels.com/photos/16563299/pexels-photo-16563299.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/16563299/",
+  "author": "Siegfried Poepperl",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "lale-cilginligi"
+ },
+ {
+  "file": "hubble-gokyuzu.jpg",
+  "url": "https://images.pexels.com/photos/6498997/pexels-photo-6498997.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/6498997/",
+  "author": "Adam Krypel",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "hubble-gerilimi"
+ },
+ {
+  "file": "antik-tapinak-sutunlari.jpg",
+  "url": "https://images.pexels.com/photos/15186534/pexels-photo-15186534.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/15186534/",
+  "author": "Pexels",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "stoacilik"
+ },
+ {
+  "file": "zaman-saat.jpg",
+  "url": "https://images.pexels.com/photos/6133070/pexels-photo-6133070.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/6133070/",
+  "author": "Jonathan Emili",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "saat-neden-altmis"
  }
 ]

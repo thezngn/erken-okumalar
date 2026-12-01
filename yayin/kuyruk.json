@@ -323,5 +323,57 @@
   "date_card": "9 Aralık 2026",
   "pub": "2026-12-09T04:45:00Z",
   "rfc": "Wed, 09 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "lale-cilginligi",
+  "file": "yayin/lale-cilginligi.html",
+  "title": "Lale Çılgınlığı: 1637 Hollanda’sında Gerçekte Ne Oldu, Anlatılanların Ne Kadarı Doğru?",
+  "desc": "1630’ların Hollanda lale piyasası: vadeli sözleşmeler, Şubat 1637 çöküşü, Goldgar’ın arşiv bulguları, Garber ile Kindleberger’in tartışması ve kaynakların çelişen yerleri.",
+  "tags": [
+   "Tarih",
+   "Ekonomi"
+  ],
+  "date_card": "10 Aralık 2026",
+  "pub": "2026-12-10T04:45:00Z",
+  "rfc": "Thu, 10 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "hubble-gerilimi",
+  "file": "yayin/hubble-gerilimi.html",
+  "title": "Hubble Gerilimi: Evrenin Genişleme Hızı İki Yöntemle İki Farklı Çıkıyor, Kimin Hesabı Bozuk?",
+  "desc": "Hubble sabiti için 67,4 ile 73 arasındaki fark: Webb teleskobu ölçümleri, Freedman ile Riess ekiplerinin ayrı sonuçları, 88 ölçümün karşılaştırması ve kaynakların çelişen yerleri.",
+  "tags": [
+   "Uzay",
+   "Bilim"
+  ],
+  "date_card": "11 Aralık 2026",
+  "pub": "2026-12-11T04:45:00Z",
+  "rfc": "Fri, 11 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "stoacilik",
+  "file": "yayin/stoacilik.html",
+  "title": "Stoacılık: Boyalı Revaktan İmparatorluk Sarayına, Kontrol Edemediğin Şeyle Ne Yapılır?",
+  "desc": "Stoacılık: MÖ 300 dolaylarında Atina’da kuruluş, mantık-fizik-etik sistemi, Epiktetos’un onay ve irade öğretisi, duygulara bakış ve kaynakların çelişen yerleri.",
+  "tags": [
+   "Felsefe",
+   "Tarih"
+  ],
+  "date_card": "12 Aralık 2026",
+  "pub": "2026-12-12T04:45:00Z",
+  "rfc": "Sat, 12 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "saat-neden-altmis",
+  "file": "yayin/saat-neden-altmis.html",
+  "title": "Saat Neden 60 Dakika? Sümer Sayıları, Batlamyus ve 1967’de Yeniden Tanımlanan Saniye",
+  "desc": "Dakikanın ve saniyenin 60’lık olmasının hikâyesi: Sümerlerin 60’lık sayı sistemi, Mısır’ın 12 bölümlü günü, Hipparkhos, Batlamyus, Biruni, mekanik saatler ve kaynakların çelişen yerleri.",
+  "tags": [
+   "Kelime Kökeni",
+   "Tarih"
+  ],
+  "date_card": "13 Aralık 2026",
+  "pub": "2026-12-13T04:45:00Z",
+  "rfc": "Sun, 13 Dec 2026 04:45:00 +0000"
  }
 ]

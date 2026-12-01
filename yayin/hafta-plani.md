@@ -56,3 +56,15 @@ Her gün 07:45 İstanbul (feed pubDate 04:45 UTC) bir Türkçe okuma. Süre: 30 
 ## 1 Aralık kararı 2 (Emrah)
 - Per 3 Ara: Çay (cha/te) kuyrukta. Dolap yazısı (yunus-emre-dolap.html) yayına alınmadı, yayin/ altında hazır bekliyor.
 - Kuyruktaki her yazı yayın saatinde güncel siteyle uyumlu olmalı: yazılar güncel şablonla (araclar/build.py) derlenir, tasarım değişince yayından önce yeniden derlenir. Önizleme dosyasına site.js de gömülür (üst çubuk görünsün diye).
+
+## 7-13 Aralık haftası (1 Aralık, Emrah: "Hepsinin ilk önerileri güzel. Bütün yazıları hazırla ve kuyruğa al.")
+- Kategoriler: Felsefe, Tarih ve kelime kökeni, Bilim ve uzay. Çarşamba Hollanda ekonomisi.
+- Cum 4 Ara Plüton, Cmt 5 Ara Daytona ve Paul Newman, Paz 6 Ara Bitcoin ve elektrik: kuyrukta.
+- Pzt 7 Ara: Theseus'un Gemisi (Felsefe, kuyrukta)
+- Sal 8 Ara: Fermi paradoksu (kuyrukta)
+- Çar 9 Ara: Hollanda ekonomisi (kuyrukta)
+- Per 10 Ara: Lale çılgınlığı (kuyrukta)
+- Cum 11 Ara: Hubble gerilimi (kuyrukta)
+- Cmt 12 Ara: Stoacılık (Felsefe, kuyrukta)
+- Paz 13 Ara: Saat neden 60 dakika (Kelime kökeni, kuyrukta)
+- Not: Hubble (6498997), Stoacılık (15186534) ve 60'lık (6133070) fotoğraflarının Pexels sayfaları bu oturumda açılamadı; fetch-images iş akışı indirecek, içerik görsel olarak kontrol edilmeli.
