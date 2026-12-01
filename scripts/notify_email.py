@@ -60,6 +60,24 @@ def tags_for(link):
         return []
 
 
+def img_row(link, title):
+    """Okumanın kapak fotoğrafı (kapaklar.json, küçük kopya). Yoksa satır boş kalır."""
+    try:
+        covers = json.load(open(os.path.join(ROOT, "kapaklar.json"), encoding="utf-8"))
+        src = covers.get(link.rsplit("/", 1)[-1])
+        if not src:
+            return ""
+        base = link.rsplit("/", 1)[0] + "/"
+        small = src.replace("images/", "images/kucuk/", 1)
+        if not os.path.exists(os.path.join(ROOT, small)):
+            small = src
+        return ('<tr><td style="padding:0;"><a href="%s"><img src="%s" width="600" alt="%s" '
+                'style="display:block;width:100%%;max-width:600px;height:auto;border:0;"></a></td></tr>'
+                % (html.escape(link), html.escape(base + small), html.escape(title)))
+    except Exception:
+        return ""
+
+
 def build(item):
     title = item.findtext("title") or ""
     link = item.findtext("link") or ""
@@ -73,10 +91,15 @@ def build(item):
         date = f"{d.day} {MON[d.month-1]} {DAY[d.weekday()]}"
     except Exception:
         date = ""
-    tags = "".join(html.escape(t) + " · " for t in tags_for(link))
+    desc = re.sub(r",\s*kaynaklarıyla\.?\s*$", ".", desc)
+    # Konu etiketleri: siyah kare + büyük harf (sitedeki konu kareleri gibi)
+    tags = "&nbsp;&nbsp;&nbsp;".join(
+        '<span style="display:inline-block;width:9px;height:9px;background:#14161a;vertical-align:0;margin-right:6px;"></span>' + html.escape(t)
+        for t in tags_for(link))
     tpl = open(os.path.join(ROOT, "templates", "email.html"), encoding="utf-8").read()
     body = (tpl.replace("{{TITLE}}", html.escape(title)).replace("{{DESC}}", html.escape(desc))
-               .replace("{{DATE}}", date).replace("{{TAGS}}", tags).replace("{{DK}}", dk).replace("{{URL}}", html.escape(link)))
+               .replace("{{DATE}}", date).replace("{{TAGS}}", tags).replace("{{DK}}", dk).replace("{{URL}}", html.escape(link))
+               .replace("{{IMG_ROW}}", img_row(link, title)))
     return title, link, body
 
 
