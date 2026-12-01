@@ -48,3 +48,7 @@ Her gün 07:45 İstanbul (feed pubDate 04:45 UTC) bir Türkçe okuma. Süre: 30 
 
 ## 22 Kasım kararı (Emrah)
 - Pazar 10:17 görevi yalnızca konu sorusu sorar ve önerileri iletir (Pazartesi dahil). Yazıları içerik oturumu yazar. 22 Kasım'da görev cevap gelmeyince 6 yazıyı kendisi yazmıştı, Emrah bunları kabul etti.
+
+## 1 Aralık kararı (Emrah)
+- Felsefe konulu yazılar da çıkacak (etiket "Felsefe"). Gün/tema ayrımı Emrah'la Pazar sorusunda netleşir.
+- Per 3 Ara: Yunus Emre'nin dolap metaforu (Felsefe, kuyrukta). Çay (cha/te) yazısı buna yer açmak için kaydı, yeni tarih Pazar sorusunda sorulur.
