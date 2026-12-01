@@ -63,8 +63,15 @@ def tags_for(link):
 def img_row(link, title):
     """Okumanın kapak fotoğrafı (kapaklar.json, küçük kopya). Yoksa satır boş kalır."""
     try:
+        name = link.rsplit("/", 1)[-1]
         covers = json.load(open(os.path.join(ROOT, "kapaklar.json"), encoding="utf-8"))
-        src = covers.get(link.rsplit("/", 1)[-1])
+        src = covers.get(name)
+        if not src:
+            # Yeni yayımlanan okuma kapaklar.json'a henüz girmemiş olabilir: sayfadaki ilk fotoğrafa bak.
+            page = os.path.join(ROOT, name)
+            if os.path.exists(page):
+                m = re.search(r'<figure class="photo">\s*<img[^>]*src="(images/[^"]+)"', open(page, encoding="utf-8").read())
+                src = m.group(1) if m else None
         if not src:
             return ""
         base = link.rsplit("/", 1)[0] + "/"
