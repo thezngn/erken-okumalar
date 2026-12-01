@@ -505,7 +505,11 @@ a:hover{text-decoration-thickness:4px;color:var(--ink)}
 /* Ortak üst çubuk */
 .sm-wrap{max-width:1200px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
 .sm-top{display:flex;align-items:center;gap:12px 22px;padding-block:18px;flex-wrap:wrap;font-family:var(--sans)}
-.sm-topband{border-bottom:1px solid var(--line);background:var(--paper)}
+/* Üst çubuk her sayfada sabit: kaydırınca ekranın üstünde kalır */
+.sm-topband{position:sticky;top:0;top:env(safe-area-inset-top,0px);z-index:50;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--paper) 92%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);transition:box-shadow .25s}
+.sm-topband.scrolled{box-shadow:0 6px 18px -12px rgba(20,22,26,.35)}
+@supports not (backdrop-filter:blur(1px)){.sm-topband{background:var(--paper)}}
+html{scroll-padding-top:86px}
 .sm-brand{display:flex;align-items:center;gap:11px;margin-right:auto;min-width:0;text-decoration:none}
 .sm-brand .sm-name{font:400 clamp(19px,1rem + .6vw,23px)/1.1 var(--head);letter-spacing:-.01em;margin:0;color:var(--ink)}
 /* Logo: geceden sabaha dönen küp (yüzler: doğan güneş, açık kitap, gece, şafak). Küpü site.js kurar. */

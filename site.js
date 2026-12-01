@@ -9,6 +9,10 @@
       '<a class="sm-rnd" href="arsiv.html" title="Rastgele bir okuma aç"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3.5c2 0 3.2 1 4.3 2.8l2.4 4.4c1 1.8 2.3 2.8 4.3 2.8H21"/><path d="M18 14l3 3-3 3"/><path d="M3 17h3.5c1.2 0 2.1-.4 2.8-1.1"/><path d="M15.2 8.1c.7-.7 1.6-1.1 2.8-1.1H21"/><path d="M18 4l3 3-3 3"/></svg>Rastgele oku</a></nav></div>';
     document.body.insertBefore(band,document.body.firstChild);top=band;
   }
+  /* Sabit üst çubuk: sayfa kayınca altına hafif gölge */
+  (function(){var tb=top.classList.contains('sm-topband')?top:top.closest('.sm-topband');if(!tb)return;
+    function f(){tb.classList.toggle('scrolled',(window.scrollY||document.documentElement.scrollTop)>4)}
+    addEventListener('scroll',f,{passive:true});f()})();
   /* Sekme simgesi: sayfada yoksa (okuma sayfaları) ekle */
   if(!document.querySelector('link[rel="icon"]')){
     var ic=document.createElement('link');ic.rel='icon';

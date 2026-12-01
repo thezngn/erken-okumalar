@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23f5c444'/%3E%3Ccircle cx='16' cy='20' r='8' fill='%23fff3c4'/%3E%3Ccircle cx='16' cy='20' r='6' fill='%23f39a1e'/%3E%3Crect y='20' width='32' height='12' rx='5' fill='%23f5c444'/%3E%3Crect x='3' y='20' width='26' height='2.8' fill='%2314161a'/%3E%3Crect x='9' y='25.5' width='14' height='2.2' fill='%2314161a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261201d">
+<link rel="stylesheet" href="style.css?v=20261201e">
 <link rel="stylesheet" href="home.css?v=20261201c">
 <script data-goatcounter="https://thezngn.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <!-- og -->
@@ -139,13 +139,13 @@ function initRandom(){
  var pool=items.slice(3+ROWS);if(pool.length<2)pool=items.slice(1);
  for(var i=pool.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=pool[i];pool[i]=pool[j];pool[j]=t}
  var box=document.createElement('aside');box.className='sm-rc';box.setAttribute('aria-label','Rastgele okuma');
- box.innerHTML='<div class="sm-rc-head"><span class="sm-eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3.5c2 0 3.2 1 4.3 2.8l2.4 4.4c1 1.8 2.3 2.8 4.3 2.8H21"/><path d="M18 14l3 3-3 3"/><path d="M3 17h3.5c1.2 0 2.1-.4 2.8-1.1"/><path d="M15.2 8.1c.7-.7 1.6-1.1 2.8-1.1H21"/><path d="M18 4l3 3-3 3"/></svg>Rastgele</span><span class="sm-rc-n" aria-hidden="true"></span></div><div class="sm-rc-stage" aria-live="off"></div>';
+ box.innerHTML='<div class="sm-rc-head"><span class="sm-eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3.5c2 0 3.2 1 4.3 2.8l2.4 4.4c1 1.8 2.3 2.8 4.3 2.8H21"/><path d="M18 14l3 3-3 3"/><path d="M3 17h3.5c1.2 0 2.1-.4 2.8-1.1"/><path d="M15.2 8.1c.7-.7 1.6-1.1 2.8-1.1H21"/><path d="M18 4l3 3-3 3"/></svg>Rastgele</span></div><div class="sm-rc-stage" aria-live="off"></div>';
  document.getElementById('sm-prev').appendChild(box);
- var stage=box.querySelector('.sm-rc-stage'),num=box.querySelector('.sm-rc-n'),k=0,cur=null;
+ var stage=box.querySelector('.sm-rc-stage'),k=0,cur=null;
  function slide(r){var a=document.createElement('a');a.className='sm-rs';a.href=r.href;
   a.innerHTML=ph(r)+'<div class="sm-rs-in">'+tags(r)+'<h3>'+esc(r.title)+'</h3><span class="sm-meta"><span>'+r.d.getDate()+' '+MON[r.d.getMonth()]+' '+r.d.getFullYear()+'</span><span>'+esc(r.dur)+'</span></span></div>';
   load(a.querySelector('.sm-ph'));return a}
- function next(first){var r=pool[k%pool.length],el=slide(r);k++;num.textContent=(((k-1)%pool.length)+1)+' / '+pool.length;
+ function next(first){var r=pool[k%pool.length],el=slide(r);k++;
   /* sonraki kartın fotoğrafını önceden yükle */
   var pre=pool[k%pool.length];if(pre&&covers&&covers[pre.href]){var im=new Image();im.src=covers[pre.href].replace(/^images\//,'images/kucuk/')}
   if(first||still){stage.innerHTML='';stage.appendChild(el);cur=el;return}
@@ -212,6 +212,6 @@ function get(p){return fetch(base+encodeURIComponent(p)+'.json').then(function(r
 });
 })();
 </script>
-<script src="site.js?v=20261201c" defer></script>
+<script src="site.js?v=20261201e" defer></script>
 </body>
 </html>
