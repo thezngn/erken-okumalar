@@ -78,3 +78,8 @@ Her gün 07:45 İstanbul (feed pubDate 04:45 UTC) bir Türkçe okuma. Süre: 30 
 - Cum 18 Ara: Karanlık madde (Bilim ve uzay)
 - Cmt 19 Ara: Moğol İmparatorluğu'nun yönetimi (Tarih ve devletler)
 - Paz 20 Ara: Trolley problemi (Felsefe)
+
+### Doğrulanamayan notlar (14-20 Aralık seti)
+- Hansa Birliği fotoğrafı (Pexels 915698): fotoğrafçı doğrulanamadı, images.json'da "DOĞRULANAMADI" yazılı.
+- Fotoğrafçısı doğrulanan: Mağara (Tsvetoslav Hristov), Polonya (Julia Volk), Anahtar (Shantanu Kumar), Karanlık madde ("Pixabay" hesabı), Moğol (zhg spark), Trolley (Sleurink .JPEG).
+- Karanlık madde yazısı Eylül 2026 LZ sonucunu yalnızca üç kurum duyurusundan aktarıyor; makale okunmadı.

@@ -375,5 +375,96 @@
   "date_card": "13 Aralık 2026",
   "pub": "2026-12-13T04:45:00Z",
   "rfc": "Sun, 13 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "hansa-birligi",
+  "file": "yayin/hansa-birligi.html",
+  "title": "Hansa Birliği: Hiç Kurulmamış Bir Devlet, 70 ile 200 Arasında Değişen Şehir ve 300 Yıllık Bir Ticaret Ağı",
+  "desc": "Kuzey Avrupa’yı 13. yüzyıldan 17. yüzyıla bağlayan Hansa Birliği: Lübeck, Kontorlar, Diyet, Stralsund Antlaşması, çöküş ve kaynakların çelişen yerleri.",
+  "tags": [
+   "Tarih",
+   "Ekonomi"
+  ],
+  "date_card": "15 Aralık 2026",
+  "pub": "2026-12-15T04:45:00Z",
+  "rfc": "Tue, 15 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "magara-alegorisi",
+  "file": "yayin/magara-alegorisi.html",
+  "title": "Platon’un Mağara Alegorisi: Gölgelere Bakan Mahkûmlar, Güneşe Çıkan Adam ve Geri Dönüşün Bedeli",
+  "desc": "Platon’un Devlet kitabındaki mağara alegorisi: sahnenin ayrıntıları, güneş ve bölünmüş çizgi ile bağlantısı, eğitim anlayışı, yönetme zorunluluğu ve yorumcuların ayrıldığı yerler.",
+  "tags": [
+   "Felsefe",
+   "Tarih"
+  ],
+  "date_card": "14 Aralık 2026",
+  "pub": "2026-12-14T04:45:00Z",
+  "rfc": "Mon, 14 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "polonya-ekonomisi",
+  "file": "yayin/polonya-ekonomisi.html",
+  "title": "Polonya Ekonomisi: 585,5 Yüzde Enflasyondan 3,5 Katı Büyük Ekonomiye, “Mucize” Tartışması ve Çelişen Rakamlar",
+  "desc": "1990’da yüzde 585,5 enflasyonla başlayan Polonya ekonomisi: büyüme, ihracat, yabancı sermaye, AB fonları tartışması, IMF dergisi ile Naumann Vakfı raporunun ayrıldığı rakamlar.",
+  "tags": [
+   "Ekonomi",
+   "Siyasi Tarih"
+  ],
+  "date_card": "16 Aralık 2026",
+  "pub": "2026-12-16T04:45:00Z",
+  "rfc": "Wed, 16 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "anahtar-ve-kilit",
+  "file": "yayin/anahtar-ve-kilit.html",
+  "title": "Anahtar ve Kilit: Dört Bin Yıllık Bir Bulmaca, Farsçada “Anahtar” Olan Bir Kilit Sözcüğü ve Ödül İçin Açılan Bir Kasa",
+  "desc": "Anahtar ve kilidin tarihi: Mısır pimli kilidi, Romalıların metal kilitleri, Bramah’ın meydan okuması, Chubb ve Yale; kilit ile anahtar sözcüklerinin kökeni ve kaynakların ayrıldığı yerler.",
+  "tags": [
+   "Kelime Kökeni",
+   "Tarih"
+  ],
+  "date_card": "17 Aralık 2026",
+  "pub": "2026-12-17T04:45:00Z",
+  "rfc": "Thu, 17 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "karanlik-madde",
+  "file": "yayin/karanlik-madde.html",
+  "title": "Karanlık Madde: Neyi Ölçüyoruz, Neyi Varsayıyoruz? Tek Bir Olay, 2,6 Sigma ve Doksan Yılı Aşkın Bir Eksik Kütle",
+  "desc": "Karanlık madde için ölçülenler (Coma kümesi, dönme eğrileri, Bullet Cluster, CMB), varsayılanlar (parçacık, MOND), ksenon dedektörlerinin boş avı ve LZ’nin Eylül 2026’daki tek olayı.",
+  "tags": [
+   "Uzay",
+   "Bilim"
+  ],
+  "date_card": "18 Aralık 2026",
+  "pub": "2026-12-18T04:45:00Z",
+  "rfc": "Fri, 18 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "mogol-yonetimi",
+  "file": "yayin/mogol-yonetimi.html",
+  "title": "Moğol İmparatorluğu Nasıl Yönetiliyordu? Gizli Bir Yasa, Çin’den Gelen Bir Posta Ağı ve Ticaretten Alınan Vergi",
+  "desc": "Moğol İmparatorluğu’nun yönetim araçları: yam posta ağı, gizli tutulan Yassa, tamga ticaret vergisi, tüccar korumaları ve kâğıt para; kaynakların sayılar ve kökenler üzerinde ayrıldığı yerler.",
+  "tags": [
+   "Tarih",
+   "Siyasi Tarih"
+  ],
+  "date_card": "19 Aralık 2026",
+  "pub": "2026-12-19T04:45:00Z",
+  "rfc": "Sat, 19 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "trolley-problemi",
+  "file": "yayin/trolley-problemi.html",
+  "title": "Trolley Problemi: Beş Kişiyi Kurtarmak İçin Kolu Çeker miydin, Köprüden İter miydin? 40 Milyon Karar ve Filozofların Kendi Şüpheleri",
+  "desc": "Trolley problemi: Foot ve Thomson’dan Greene’in beyin görüntülemesine, Moral Machine’in 40 milyon kararına ve filozofların anketine; sezgilerimizin neyi gösterdiği ve yöntemin sınırları.",
+  "tags": [
+   "Felsefe",
+   "Bilim"
+  ],
+  "date_card": "20 Aralık 2026",
+  "pub": "2026-12-20T04:45:00Z",
+  "rfc": "Sun, 20 Dec 2026 04:45:00 +0000"
  }
 ]

@@ -458,5 +458,75 @@
   "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
   "verified": "2026-12-01",
   "used_in": "saat-neden-altmis"
+ },
+ {
+  "file": "hansa-stralsund-limani.jpg",
+  "url": "https://images.pexels.com/photos/915698/pexels-photo-915698.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/915698/",
+  "author": "DOĞRULANAMADI",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "hansa-birligi"
+ },
+ {
+  "file": "magara-gun-isigi.jpg",
+  "url": "https://images.pexels.com/photos/2499862/pexels-photo-2499862.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/2499862/",
+  "author": "Tsvetoslav Hristov",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "magara-alegorisi"
+ },
+ {
+  "file": "gdansk-motlava-nehri.jpg",
+  "url": "https://images.pexels.com/photos/5273641/pexels-photo-5273641.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/old-european-city-district-on-river-coast-5273641/",
+  "author": "Julia Volk",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "polonya-ekonomisi"
+ },
+ {
+  "file": "anahtar-eski-asma-kilit.jpg",
+  "url": "https://images.pexels.com/photos/16564254/pexels-photo-16564254.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/creative-photo-of-a-lock-key-16564254/",
+  "author": "Shantanu Kumar",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "anahtar-ve-kilit"
+ },
+ {
+  "file": "karanlik-samanyolu-gece.jpg",
+  "url": "https://images.pexels.com/photos/433155/pexels-photo-433155.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/milky-way-galaxy-433155/",
+  "author": "Pixabay",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "karanlik-madde"
+ },
+ {
+  "file": "mogol-bozkirda-ger.jpg",
+  "url": "https://images.pexels.com/photos/39839229/pexels-photo-39839229.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/scenic-view-of-mongolian-ger-on-vast-grassland-39839229/",
+  "author": "zhg spark",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "mogol-yonetimi"
+ },
+ {
+  "file": "trolley-demiryolu-kavsagi.jpg",
+  "url": "https://images.pexels.com/photos/13126450/pexels-photo-13126450.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/empty-railway-during-night-time-13126450/",
+  "author": "Sleurink .JPEG",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-01",
+  "used_in": "trolley-problemi"
  }
 ]
