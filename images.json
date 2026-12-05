@@ -568,5 +568,75 @@
   "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
   "verified": "2026-12-01",
   "used_in": "takvim-ay-isimleri"
+ },
+ {
+  "file": "carrington-kutup-isigi.jpg",
+  "url": "https://images.pexels.com/photos/16309468/pexels-photo-16309468.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/aurora-on-night-sky-16309468/",
+  "author": "John De Leon",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-05",
+  "used_in": "carrington-olayi"
+ },
+ {
+  "file": "cenova-liman.jpg",
+  "url": "https://images.pexels.com/photos/15453262/pexels-photo-15453262.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/city-in-summer-15453262/",
+  "author": "Diego F. Parra",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-05",
+  "used_in": "cenova-bankaciligi"
+ },
+ {
+  "file": "epikuros-akropol.jpg",
+  "url": "https://images.pexels.com/photos/13748597/pexels-photo-13748597.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/clouds-over-ruins-13748597/",
+  "author": "Maksim Romashkin",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-05",
+  "used_in": "epikuros"
+ },
+ {
+  "file": "entropi-kum-saati.jpg",
+  "url": "https://images.pexels.com/photos/7944783/pexels-photo-7944783.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/close-up-shot-of-an-hourglass-and-a-branch-on-sand-7944783/",
+  "author": "Ron Lach",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-05",
+  "used_in": "entropi-zamanin-oku"
+ },
+ {
+  "file": "habsburg-prag-silueti.jpg",
+  "url": "https://images.pexels.com/photos/32813083/pexels-photo-32813083.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/scenic-view-of-historic-prague-skyline-at-sunset-32813083/",
+  "author": "Sebastian Sollfrank",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-05",
+  "used_in": "habsburg-cok-dilli-yonetim"
+ },
+ {
+  "file": "yunanistan-santorini.jpg",
+  "url": "https://images.pexels.com/photos/161815/pexels-photo-161815.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/landscape-view-of-greece-during-day-time-161815/",
+  "author": "Pixabay",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-05",
+  "used_in": "yunanistan-ekonomisi"
+ },
+ {
+  "file": "mum-alevi.jpg",
+  "url": "https://images.pexels.com/photos/8564624/pexels-photo-8564624.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "page": "https://www.pexels.com/photo/photo-of-a-candle-flame-in-the-dark-8564624/",
+  "author": "Nothing Ahead",
+  "source": "Pexels",
+  "license": "Pexels License (ücretsiz kullanım; sayfada: Free)",
+  "verified": "2026-12-05",
+  "used_in": "mum-ve-isik"
  }
 ]

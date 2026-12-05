@@ -98,3 +98,17 @@ Her gün 07:45 İstanbul (feed pubDate 04:45 UTC) bir Türkçe okuma. Süre: 30 
 - Çar 30 Ara: Yunanistan ekonomisi
 - Per 31 Ara: Mum ve ışık, kandil/lamba/fener kelimeleri (Kelime ve eşya kökeni)
 - 31 Aralık için yılbaşı temalı özel yazı istenmedi, normal akış.
+
+## Doğrulanamayan notlar (21-31 Aralık seti, 5 Aralık'ta yazıldı)
+- Birçok kaynak yalnızca arama özeti olarak okundu, sayfaların tamamı okunmadı.
+- İsveç: 16 Aralık Riksbank kararı yazıdaki rakamları değiştirebilir.
+- Çola: vergi oranları bir Scribd notundan geliyor.
+- Rawls ve Epiküros: Stanford Encyclopedia sayfaları arama özeti olarak okundu. Kyriai Doxai sayısı doğrulanmadı. Epiküros'ta doğrudan alıntı yok.
+- Takvim: Nişanyan madde sayfaları görülmedi, popüler siteler yalnızca çelişkiyi göstermek için kullanıldı.
+- Carrington: fotoğraf (Pexels 16309468) lisansı ve kişi içermediği sayfadan doğrulanmadı. Maliyet ve olasılık tahminleri çok geniş aralıkta (on yılda %0,46 ile %12).
+- Cenova: Scriba kartüleri sayıları (1.306 akit, yaklaşık %80 societas) bir bloga dayanıyor. Fugger florini ile Centurione dükası karşılaştırılamaz.
+- Entropi: tahminler farklı birimlerde (bit ve k_B), log10 değerleri kendi hesabım.
+- Habsburg: Languagehat blogu (80 kelime, beşte bir kuralı) ikincil kaynak. 1910/1911 sayım tarihi tutarsız.
+- Yunanistan: farklı kurumların ve farklı tarihlerin tahminleri karışık. 17 Kasım 2026 Komisyon sonbahar tahmini son veri.
+- Mum ve ışık: Nişanyan sayfaları okunamadı, kökenler Wiktionary ve TDV özetlerine dayanıyor. Aydınlatma verimi ikincil derleme (Nordhaus'un özgün çalışması görülmedi). Bazı kaynak bağlantıları doğrulanmadığı için adla anıldı.
+- Tüm fotoğraflarda kişi bulunmadığı sayfa açıklamalarından anlaşıldı, görsel olarak doğrulanmadı.

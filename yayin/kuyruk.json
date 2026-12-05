@@ -516,5 +516,95 @@
   "date_card": "24 Aralık 2026",
   "pub": "2026-12-24T04:45:00Z",
   "rfc": "Thu, 24 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "carrington-olayi",
+  "file": "yayin/carrington-olayi.html",
+  "title": "Carrington Olayı (1859): Telgraf Ofisleri Kıvılcım Saçtı, Kutup Işıkları Tropiklerde Görüldü, Bugün Olsa Maliyet 0,6 ile 2,6 Trilyon Dolar",
+  "desc": "Carrington Olayı: 1859 güneş fırtınasının şiddeti, telgraf yangınları, Lloyd’s’un 0,6-2,6 trilyon dolarlık senaryosu, onyıl başına olasılık tahminlerinin 0,46% ile 12% arasındaki farkı ve Mayıs 2024 Gannon fırtınası.",
+  "tags": [
+   "Uzay",
+   "Bilim"
+  ],
+  "date_card": "25 Aralık 2026",
+  "pub": "2026-12-25T04:45:00Z",
+  "rfc": "Fri, 25 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "cenova-bankaciligi",
+  "file": "yayin/cenova-bankaciligi.html",
+  "title": "Cenova ve Bankacılığın Doğuşu: Deniz Kredisinden San Giorgio’ya, Oradan İspanya Krallarının Kasasına",
+  "desc": "Cenova bankacılığı: 12. yüzyıl noter kayıtları ve deniz kredisi, 1407’de kurulan Casa di San Giorgio, İspanya krallarına verilen asiento kredileri, 1575 ödeme durdurma ve kaynakların ayrıştığı noktalar.",
+  "tags": [
+   "Ekonomi",
+   "Tarih"
+  ],
+  "date_card": "26 Aralık 2026",
+  "pub": "2026-12-26T04:45:00Z",
+  "rfc": "Sat, 26 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "epikuros",
+  "file": "yayin/epikuros.html",
+  "title": "Epiküros: Bahçedeki Filozof Zevki Savunurken Neden Sade Ekmek ve Su İstiyordu",
+  "desc": "Epiküros ve Bahçe okulu: zevk ile acısızlığın ilişkisi, arzuların üçlü sınıflaması, ölüm korkusuna karşı argüman, günümüze kalan üç mektup ve Herculaneum papirüsleri, kaynakların ayrıştığı noktalar.",
+  "tags": [
+   "Felsefe",
+   "Tarih"
+  ],
+  "date_card": "27 Aralık 2026",
+  "pub": "2026-12-27T04:45:00Z",
+  "rfc": "Sun, 27 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "entropi-zamanin-oku",
+  "file": "yayin/entropi-zamanin-oku.html",
+  "title": "Entropi ve Zamanın Oku: Fizik Yasaları İleri Geri Fark Etmezken Zaman Neden Tek Yöne Akar",
+  "desc": "Entropi ve zamanın oku: Clausius’un 1865 tanımı, Boltzmann’ın olasılık yorumu, Loschmidt’in itirazı, Geçmiş Hipotezi, gözlenebilir evrenin entropi dökümü ve kaynakların ayrıştığı noktalar.",
+  "tags": [
+   "Bilim",
+   "Uzay"
+  ],
+  "date_card": "28 Aralık 2026",
+  "pub": "2026-12-28T04:45:00Z",
+  "rfc": "Mon, 28 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "habsburg-cok-dilli-yonetim",
+  "file": "yayin/habsburg-cok-dilli-yonetim.html",
+  "title": "Habsburg İmparatorluğu’nda Çok Dilli Yönetim: Resmî Dili Olmayan Devlet, Komuta Dili 80 Kelime ve Bir Dil Kararnamesi Yüzünden Düşen Başbakan",
+  "desc": "Habsburg yönetiminde diller: Avusturya’nın resmî dili olmaması, 1867 Anayasası’nın 19. maddesi, Umgangssprache nüfus sayımları, 1880 ve 1897 dil kararnameleri, ordudaki alay dilleri ve kaynakların ayrıştığı noktalar.",
+  "tags": [
+   "Tarih",
+   "Siyasi Tarih"
+  ],
+  "date_card": "29 Aralık 2026",
+  "pub": "2026-12-29T04:45:00Z",
+  "rfc": "Tue, 29 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "yunanistan-ekonomisi",
+  "file": "yayin/yunanistan-ekonomisi.html",
+  "title": "Yunanistan Ekonomisi: 289 Milyar Euro’luk Kurtarma Paketinden Erken Ödemelere, Borç Oranı Hâlâ AB’nin En Yükseği mi?",
+  "desc": "Yunanistan ekonomisi: 2010-2018 kurtarma programları, borç/GSYİH oranının 2020 zirvesinden düşüşü, Komisyon, IMF ve OECD’nin 2026-2027 büyüme tahminleri, erken borç ödemeleri ve kaynakların ayrıştığı noktalar.",
+  "tags": [
+   "Ekonomi"
+  ],
+  "date_card": "30 Aralık 2026",
+  "pub": "2026-12-30T04:45:00Z",
+  "rfc": "Wed, 30 Dec 2026 04:45:00 +0000"
+ },
+ {
+  "slug": "mum-ve-isik",
+  "file": "yayin/mum-ve-isik.html",
+  "title": "Mum ve Işık: Kandil, Lamba ve Fener Türkçeye Hangi Dillerden Geçti, Bir Mum Ne Kadar Aydınlatır?",
+  "desc": "Mum ve ışık: kandil, lamba, fener, fanus ve mum kelimelerinin kökeni, candela sözcüğünün Latinceden Arapçaya yolculuğu, mumun tarihi ve aydınlatma verimliliğinin lümen/watt cinsinden karşılaştırması.",
+  "tags": [
+   "Kelime Kökeni",
+   "Tarih"
+  ],
+  "date_card": "31 Aralık 2026",
+  "pub": "2026-12-31T04:45:00Z",
+  "rfc": "Thu, 31 Dec 2026 04:45:00 +0000"
  }
 ]
