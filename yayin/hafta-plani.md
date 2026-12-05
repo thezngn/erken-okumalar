@@ -83,3 +83,18 @@ Her gün 07:45 İstanbul (feed pubDate 04:45 UTC) bir Türkçe okuma. Süre: 30 
 - Hansa Birliği fotoğrafı (Pexels 915698): fotoğrafçı doğrulanamadı, images.json'da "DOĞRULANAMADI" yazılı.
 - Fotoğrafçısı doğrulanan: Mağara (Tsvetoslav Hristov), Polonya (Julia Volk), Anahtar (Shantanu Kumar), Karanlık madde ("Pixabay" hesabı), Moğol (zhg spark), Trolley (Sleurink .JPEG).
 - Karanlık madde yazısı Eylül 2026 LZ sonucunu yalnızca üç kurum duyurusundan aktarıyor; makale okunmadı.
+
+## 21-31 Aralık planı (5 Aralık, Emrah seçti)
+- Kategoriler: Felsefe, Tarih ve devletler, Bilim ve uzay, Kelime ve eşya kökeni. Çarşambalar Emrah'ın seçtiği AB ülkeleri.
+- Pzt 21 Ara: Rawls'un cehalet perdesi (Felsefe)
+- Sal 22 Ara: Çola Devleti ve Hint Okyanusu ticareti (Tarih ve devletler)
+- Çar 23 Ara: İsveç ekonomisi
+- Per 24 Ara: Takvim, ay isimlerinin kökeni (Kelime ve eşya kökeni)
+- Cum 25 Ara: Carrington Olayı ve güneş fırtınaları (Bilim ve uzay)
+- Cmt 26 Ara: Cenova ve bankacılığın doğuşu (Tarih ve devletler)
+- Paz 27 Ara: Epiküros (Felsefe)
+- Pzt 28 Ara: Entropi ve zamanın oku (Bilim ve uzay)
+- Sal 29 Ara: Habsburg İmparatorluğu'nun çok dilli yönetimi (Tarih ve devletler)
+- Çar 30 Ara: Yunanistan ekonomisi
+- Per 31 Ara: Mum ve ışık, kandil/lamba/fener kelimeleri (Kelime ve eşya kökeni)
+- 31 Aralık için yılbaşı temalı özel yazı istenmedi, normal akış.
