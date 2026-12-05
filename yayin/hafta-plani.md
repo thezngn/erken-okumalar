@@ -68,3 +68,13 @@ Her gün 07:45 İstanbul (feed pubDate 04:45 UTC) bir Türkçe okuma. Süre: 30 
 - Cmt 12 Ara: Stoacılık (Felsefe, kuyrukta)
 - Paz 13 Ara: Saat neden 60 dakika (Kelime kökeni, kuyrukta)
 - Not: Hubble (6498997), Stoacılık (15186534) ve 60'lık (6133070) fotoğraflarının Pexels sayfaları bu oturumda açılamadı; fetch-images iş akışı indirecek, içerik görsel olarak kontrol edilmeli.
+
+## 14-20 Aralık haftası (5 Aralık, Emrah seçti)
+- Kategoriler: Felsefe, Tarih ve devletler, Bilim ve uzay, Kelime ve eşya kökeni. Çarşamba Polonya.
+- Pzt 14 Ara: Platon'un mağara alegorisi (Felsefe)
+- Sal 15 Ara: Hansa Birliği (Tarih ve devletler)
+- Çar 16 Ara: Polonya ekonomisi
+- Per 17 Ara: Anahtar ve kilit (Kelime ve eşya kökeni)
+- Cum 18 Ara: Karanlık madde (Bilim ve uzay)
+- Cmt 19 Ara: Moğol İmparatorluğu'nun yönetimi (Tarih ve devletler)
+- Paz 20 Ara: Trolley problemi (Felsefe)
