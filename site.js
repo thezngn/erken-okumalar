@@ -77,6 +77,26 @@
   upd();addEventListener('load',upd);
 })();
 
+/* Kapak fotoğrafı: sayfa kaydıkça hafif derinlik (yalnız okuma sayfaları, hareket azaltma kapalıysa). */
+(function(){
+  if(document.body.classList.contains('home')||document.body.classList.contains('sm-page'))return;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var imgs=[].slice.call(document.querySelectorAll('figure.photo img'));
+  if(!imgs.length)return;
+  var tick=false;
+  function upd(){
+    tick=false;var vh=innerHeight||1;
+    imgs.forEach(function(im){
+      var fig=im.closest('figure.photo');if(!fig)return;
+      var r=fig.getBoundingClientRect();if(r.bottom<-40||r.top>vh+40)return;
+      var p=Math.max(-1,Math.min(1,(r.top+r.height/2-vh/2)/vh));
+      im.style.transform='scale(1.07) translate3d(0,'+(p*-22).toFixed(1)+'px,0)';
+    });
+  }
+  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});
+  addEventListener('resize',upd);upd();
+})();
+
 /* Okuma sayfalarının sonunda ana sayfa bağlantısı. */
 (function(){
   if(document.body.classList.contains('home')||document.querySelector('.backhome'))return;

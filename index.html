@@ -14,8 +14,8 @@
 <link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="https://thezngn.github.io/erken-okumalar/images/genis/entropi-kum-saati-960.webp 960w, https://thezngn.github.io/erken-okumalar/images/genis/entropi-kum-saati-1440.webp 1440w, https://thezngn.github.io/erken-okumalar/images/genis/entropi-kum-saati-2400.webp 2400w" imagesizes="(max-width:900px) 100vw, 62vw">
 <!-- /preload -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Young+Serif&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=20261228b">
-<link rel="stylesheet" href="home.css?v=20261228b">
+<link rel="stylesheet" href="style.css?v=20261229a">
+<link rel="stylesheet" href="home.css?v=20261229a">
 <script data-goatcounter="https://thezngn.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <!-- og -->
 <link rel="canonical" href="https://thezngn.github.io/erken-okumalar/">
@@ -170,6 +170,13 @@ document.getElementById('sm-strip').innerHTML='<span><b>'+DAY[now.d.getDay()]+',
 /* Önceki iki gün */
 function when(r){var n=ago(r.d);return (n===1?'Dün · ':n===2?'Önceki gün · ':'')+r.d.getDate()+' '+MON[r.d.getMonth()]+' '+DAY[r.d.getDay()]}
 document.getElementById('sm-prev').innerHTML=prev.map(function(r){return '<a class="sm-pc" href="'+esc(r.href)+'">'+ph(r)+'<div class="sm-in"><span class="sm-when">'+when(r)+'</span>'+tags(r)+'<h3>'+esc(r.title)+'</h3><p class="sm-desc" data-for="'+esc(r.href)+'" hidden></p><div class="sm-meta" data-rd="'+esc(r.href)+'"><span>'+esc(r.dur)+'</span></div></div></a>'}).join('');
+/* Fareli cihazlarda kart imlece göre en fazla ~2° eğilir (dokunmatikte ve hareket azaltmada kapalı). */
+if(!still&&matchMedia('(hover:hover) and (pointer:fine)').matches){
+ [].forEach.call(document.querySelectorAll('.sm-pc'),function(c){
+  c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--tx',((e.clientX-r.left)/r.width-.5)*4.4);c.style.setProperty('--ty',(.5-(e.clientY-r.top)/r.height)*4.4)});
+  c.addEventListener('pointerleave',function(){c.style.setProperty('--tx',0);c.style.setProperty('--ty',0)});
+ });
+}
 
 /* Rastgele kartı: ana sayfada görünmeyen okumalardan, 5 saniyede bir yana kayarak değişir (durmaz).
    Kapak fotoğrafları hazırlandıktan sonra çağrılır (aşağıda). */
@@ -279,6 +286,6 @@ fetch('feed.xml').then(function(r){return r.ok?r.text():''}).then(function(x){
 }).catch(function(){});
 })();
 </script>
-<script src="site.js?v=20261228b" defer></script>
+<script src="site.js?v=20261229a" defer></script>
 </body>
 </html>
