@@ -11,11 +11,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- preload -->
-<link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="https://thezngn.github.io/erken-okumalar/images/genis/habsburg-prag-silueti-960.webp 960w, https://thezngn.github.io/erken-okumalar/images/genis/habsburg-prag-silueti-1440.webp 1440w, https://thezngn.github.io/erken-okumalar/images/genis/habsburg-prag-silueti-2400.webp 2400w" imagesizes="(max-width:900px) 100vw, 62vw">
+<link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="https://thezngn.github.io/erken-okumalar/images/genis/habsburg-prag-silueti-960.webp 960w, https://thezngn.github.io/erken-okumalar/images/genis/habsburg-prag-silueti-1440.webp 1440w, https://thezngn.github.io/erken-okumalar/images/genis/habsburg-prag-silueti-2400.webp 2400w" imagesizes="100vw">
 <!-- /preload -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Young+Serif&amp;display=swap">
 <link rel="stylesheet" href="style.css?v=20261229a">
-<link rel="stylesheet" href="home.css?v=20261229a">
+<link rel="stylesheet" href="home.css?v=cesur1">
 <script data-goatcounter="https://thezngn.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <!-- og -->
 <link rel="canonical" href="https://thezngn.github.io/erken-okumalar/">
@@ -45,8 +45,8 @@
 <a class="sm-rnd" id="sm-rnd" href="arsiv.html" title="Arşivden rastgele bir okuma aç"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3.5c2 0 3.2 1 4.3 2.8l2.4 4.4c1 1.8 2.3 2.8 4.3 2.8H21"/><path d="M18 14l3 3-3 3"/><path d="M3 17h3.5c1.2 0 2.1-.4 2.8-1.1"/><path d="M15.2 8.1c.7-.7 1.6-1.1 2.8-1.1H21"/><path d="M18 4l3 3-3 3"/></svg>Rastgele oku</a>
 </nav>
 </div></header>
-<main class="sm-wrap">
 <section class="sm-today" id="sm-today" aria-label="Bugünün okuması"></section>
+<main class="sm-wrap">
 <div class="sm-strip" id="sm-strip"></div>
 <section class="sm-prev" id="sm-prev" aria-label="Önceki iki günün okumaları"></section>
 <div class="sm-body">
@@ -156,8 +156,9 @@ if(!now)return;
 /* Bugün */
 var isToday=ago(now.d)===0;
 var todayEl=document.getElementById('sm-today');
-todayEl.innerHTML='<figure class="sm-ph sm-hero" data-img="'+esc(now.href)+'"><div class="sm-par"><img alt="" fetchpriority="high" decoding="async"></div><span class="sm-wipe" aria-hidden="true"></span></figure>'+
- '<div class="sm-panel"><span class="sm-sunrise" aria-hidden="true"></span><span class="sm-eyebrow sm-rv" style="--i:0">'+(isToday?'Bu sabahın okuması':'Son okuma')+' · '+esc(now.dur)+'</span><div class="sm-rv" style="--i:1">'+tags(now)+'</div><h2 class="sm-rv" style="--i:2"><a href="'+esc(now.href)+'">'+esc(now.title)+'</a></h2><hr class="sm-rv" style="--i:3"><p class="sm-desc sm-rv" style="--i:4" hidden></p><a class="sm-btn sm-rv" style="--i:5" href="'+esc(now.href)+'">Okumaya başla <span aria-hidden="true">→</span></a></div>';
+todayEl.innerHTML='<figure class="sm-ph sm-hero" data-img="'+esc(now.href)+'"><div class="sm-par"><img alt="" fetchpriority="high" decoding="async"></div><span class="sm-wipe" aria-hidden="true"></span>'+
+ '<div class="sm-cover"><span class="sm-eyebrow sm-rv" style="--i:0">'+(isToday?'Bu sabahın okuması':'Son okuma')+' · '+esc(now.dur)+'</span><div class="sm-rv" style="--i:1">'+tags(now)+'</div><h2 class="sm-rv" style="--i:2"><a href="'+esc(now.href)+'">'+esc(now.title)+'</a></h2></div></figure>'+
+ '<div class="sm-panel"><span class="sm-sunrise" aria-hidden="true"></span><hr><p class="sm-desc" hidden></p><a class="sm-btn" href="'+esc(now.href)+'">Okumaya başla <span aria-hidden="true">→</span></a></div>';
 /* Akış efekti: fotoğraf kayarak açılır, yavaşça yakınlaşır, sayfa kaydıkça paralaks; panelde güneş doğar, satırlar sırayla gelir. */
 var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 requestAnimationFrame(function(){requestAnimationFrame(function(){todayEl.classList.add('in')})});
@@ -264,10 +265,10 @@ function setImg(fig,src){var img=fig.querySelector('img');if(!src){return}
   var par=img.parentNode,pic=document.createElement('picture');
   par.insertBefore(pic,img);pic.appendChild(img);
   var so=document.createElement('source');
-  so.type='image/webp';so.sizes='(max-width:900px) 100vw, 62vw';
+  so.type='image/webp';so.sizes='100vw';
   so.srcset='images/genis/'+stem+'-960.webp 960w, images/genis/'+stem+'-1440.webp 1440w, images/genis/'+stem+'-2400.webp 2400w';
   pic.insertBefore(so,img);
-  img.sizes='(max-width:900px) 100vw, 62vw';
+  img.sizes='100vw';
   img.src=main;
  }else img.src=main}
 function fromPage(fig,href){fetch(href).then(function(r){return r.ok?r.text():''}).then(function(t){var m=t.match(/<figure class="photo">\s*<img[^>]*src="(images\/[^"]+)"/);setImg(fig,m&&m[1])}).catch(function(){})}
