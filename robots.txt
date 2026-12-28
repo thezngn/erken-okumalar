@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /erken-okumalar/yayin/
+
+Sitemap: https://thezngn.github.io/erken-okumalar/sitemap.xml

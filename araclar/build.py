@@ -6,6 +6,9 @@ os.makedirs(OUT,exist_ok=True)
 def build(slug,title,desc,date,tags,body,src,note,photo=None,dk=13):
     s=open(R+'ataturk-10-kasim-ortadogu.html',encoding='utf-8').read()
     head=s[:s.index('<div class="hero"')]
+    # Şablonun og/canonical/JSON-LD ve ön yükleme bloğu bu sayfaya ait değil; yayında ensure_og.py ekler.
+    head=re.sub(r'\n?<!-- og -->.*?<!-- /og -->','',head,flags=re.S)
+    head=re.sub(r'\n?<!-- preload -->.*?<!-- /preload -->','',head,flags=re.S)
     head=re.sub(r'<title>.*?</title>','<title>'+title+' · Erken Okumalar</title>',head,flags=re.S)
     head=re.sub(r'<meta name="description" content=".*?">','<meta name="description" content="'+desc+'">',head,flags=re.S)
     hero=s[s.index('<div class="hero"'):s.index('<p class="meta">')]

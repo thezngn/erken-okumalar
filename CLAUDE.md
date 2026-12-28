@@ -20,7 +20,13 @@ Kural: okuma yazıları yalnızca içerik oturumunda yazılır. Altyapı oturumu
 - Kapak fotoğrafları kapaklar.json'dan gelir (okuma sayfasındaki ilk `figure.photo` görseli). ensure_og.py her çalıştığında bu dosyayı yeniler; listede olmayan okumanın fotoğrafını sayfa kendisi okuma sayfasından bulur.
 - Kartlar fotoğrafların küçük kopyalarını kullanır: images/kucuk/ (en fazla 900 px). fetch-images.yml yeni fotoğraf indirince scripts/make_thumbs.py ile üretir; küçük kopya yoksa sayfa tam boy fotoğrafa döner.
 - Ana sayfadaki "bugün" bloğu yüksek çözünürlüklü kopyayı kullanır: images/genis/ (2400 px, kaynaktan w=2400 ile indirilir). İçerik oturumu fotoğraf seçerken kaynağın en az 2400 px genişlikte olmasına dikkat etmeli; yatay (manzara) fotoğraflar bu blokta en iyi görünür.
-- style.css veya site.js değişince tüm sayfalardaki `?v=` değerini birlikte artır (yayin/ altındaki sayfalar dahil).
+- Bugün bloğu duyarlı WebP kullanır (`images/genis/<ad>-960.webp`, `-1440.webp`, `-2400.webp`; make_thumbs.py üretir, geniş JPEG yedek kalır). `index.html` betiği `<picture>` kurar; WebP yoksa geniş JPEG'e, o da yoksa kökteki orijinale düşer. Ana sayfa `<head>`'indeki hero preload'u (`imagesrcset`) ensure_og.py bugünün kapağına göre yazar.
+- Rastgele kartı beklemeden 5 saniyede bir değişir; üzerine gelince durmaz (sahibinin kararı). Kart içindeki bağlantı odaklanınca (`:focus-within`) ve `.sm-rc-pause` düğmesiyle durur. "Hareketi azalt" açıkken zaten dönmez.
+- Yazı tipi sayfa `<head>`'indeki Google Fonts `<link>`'i ile yüklenir (Figtree + Young Serif; style.css'te `@import` yok). Yeni/şablon sayfada bu link ve preconnect'ler bulunmalı.
+- Yazıların başlık/özet/ilk fotoğrafından üretilen og/twitter, canonical, RSS keşfi, JSON-LD, `og:image:alt`, kapaklar.json ve `sitemap.xml` ensure_og.py'den gelir; `yayin/*.html` kaynak kopyalarında da aynı blok (kök adrese işaret eder) tazelenir. `araclar/build.py` şablonun og/preload bloğunu dışarıda bırakır, yayında ensure_og.py ekler. Ana sayfa/arşiv/abone meta description'ı site sloganıyla uyumludur; retag süre sayılarını günceller.
+- `404.html` GitHub Pages'te eksik adreslerde açılır; bağlantıları ve style.css yolu mutlak `/erken-okumalar/...` olmalı, `noindex`'tir (ensure_og/ensure_site_js dokunmaz, sitemap'te yok). `robots.txt` yayin/ dizinini taramaya kapatır.
+- Mobilde (≤680 px) üst çubukta yalnız "Abone ol" ve "Rastgele oku" görünür (hedef yüksekliği 44 px); ≤900 px ana sayfada sağ sütun (konular/bağlantılar) satırların üstüne geçer; ≤350 px site adı görsel olarak gizlenir (ekran okuyucuda kalır). Okuma sayfalarının imza satırında da görünür RSS bağlantısı var.
+- style.css, home.css veya site.js değişince tüm sayfalardaki `?v=` değerini birlikte artır (yayin/ altındaki sayfalar ve 404.html dahil).
 - Bulut görevleri: her sabah 07:45'te yayin-kuyrugu.yml iş akışını başlatır; Pazar 10:17'de haftalık konu sorusu gelir.
 
 ## Yayın akışı

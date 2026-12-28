@@ -91,7 +91,7 @@
   if(document.querySelector('.sig'))return;
   var y=new Date().getFullYear(),yr=y>2026?'2026–'+y:'2026';
   var p=document.createElement('p');p.className='sig';
-  p.innerHTML='<span class="sig-sun" aria-hidden="true"></span><a href="https://claude.ai" target="_blank" rel="noopener">Claude</a> (Anthropic) ile yapıldı · <span class="sig-name">Emrah Zengin</span> · '+yr;
+  p.innerHTML='<span class="sig-sun" aria-hidden="true"></span><a href="https://claude.ai" target="_blank" rel="noopener">Claude</a> (Anthropic) ile yapıldı · <span class="sig-name">Emrah Zengin</span> · '+yr+' · <a href="feed.xml">RSS akışı</a>';
   var home=document.body.classList.contains('home');
   var after=home?document.querySelector('.site-foot'):document.querySelector('.backhome');
   if(after&&after.parentNode)after.parentNode.insertBefore(p,after.nextSibling);

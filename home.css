@@ -12,6 +12,7 @@ body.sabah{font-size:15px;line-height:1.55}
 .sm-today{position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(min(100%,330px),1fr);min-height:clamp(260px,35vw,460px);margin-top:22px;isolation:isolate}
 .sm-hero{min-height:clamp(200px,34vw,460px)}
 .sm-par{position:absolute;inset:-9% 0;will-change:transform}
+.sm-par picture{display:contents}
 .sm-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:60% 40%;
  transform:scale(1.14);animation:sm-kb 26s ease-in-out 1.4s infinite alternate}
 @keyframes sm-kb{from{transform:scale(1.14)}to{transform:scale(1.26) translate(-2.5%,1.5%)}}
@@ -54,6 +55,11 @@ hr.sm-rv{transform:scaleX(0);transition:transform 1s cubic-bezier(.77,0,.18,1),o
 .sm-rc-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .sm-rc-head .sm-eyebrow{display:inline-flex;align-items:center;gap:7px;color:var(--sun)}
 .sm-rc-head svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+/* Rastgele kartı duraklat/sürdür düğmesi */
+.sm-rc-pause{display:inline-flex;align-items:center;justify-content:center;flex:none;width:32px;height:32px;padding:0;background:none;border:1px solid color-mix(in srgb,var(--rc-ink) 38%,transparent);color:var(--rc-ink);cursor:pointer;border-radius:0}
+.sm-rc-pause:hover{border-color:var(--sun);color:var(--sun)}
+.sm-rc-pause:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
+.sm-rc-pause svg{width:14px;height:14px;fill:currentColor;stroke:none}
 .sm-rc-n{font:600 11px var(--sans);color:color-mix(in srgb,var(--rc-ink) 60%,transparent);font-variant-numeric:tabular-nums}
 .sm-rc-stage{display:grid;overflow:hidden}
 .sm-rs{grid-area:1/1;display:grid;gap:10px;align-content:start;color:var(--rc-ink);transition:transform .7s cubic-bezier(.7,0,.2,1),opacity .7s ease}
@@ -124,13 +130,18 @@ hr.sm-rv{transform:scaleX(0);transition:transform 1s cubic-bezier(.77,0,.18,1),o
 .sm-links{display:flex;flex-direction:column;gap:8px;font-size:14px}
 .sm-links a{border-bottom:1px solid var(--line);padding-bottom:8px;color:var(--ink)}
 
+@media (pointer:coarse){.sm-rc-pause{width:44px;height:44px}}
 @media (max-width:900px){
  .sm-today{grid-template-columns:minmax(0,1fr)}
  .sm-body{grid-template-columns:minmax(0,1fr)}
+ /* Dar ekranda Abone ol / Konular / Arşiv bağlantıları satırların üstünde */
+ .sm-body>section{order:2}
+ .sm-aside{order:1}
 }
 @media (max-width:680px){
  .sm-today{margin-top:10px}
  .sm-prev{grid-template-columns:minmax(0,1fr)}
+ .sm-rc-pause{width:44px;height:44px}
  /* Telefonda Rastgele kartı bugünün okumasının hemen altında */
  .sm-rc{order:-1}
  .sm-rs{grid-template-columns:118px minmax(0,1fr);gap:14px}

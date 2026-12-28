@@ -1,7 +1,6 @@
 /* Erken Okumalar — "şafak" tasarımı (v7)
    Renk: sabah sisi kağıt, mürekkep laciverti, şafak çividi; gece: şafak öncesi.
-   Yazı: Newsreader (okuma), Instrument Sans (arayüz). */
-@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Young+Serif&family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap");
+   Yazılar sayfa <head>'inden yüklenir: Young Serif (başlık), Figtree (metin ve arayüz). */
 
 :root{
 --paper:#f6f8f7;--card:#ffffff;--ink:#26323b;--muted:#64727c;--faint:#97a3ab;--line:#e2e8e5;--line2:#edf1ef;
@@ -323,7 +322,7 @@ li.now h3{font:500 29px/1.16 var(--serif);letter-spacing:-.018em;margin:0 0 10px
 .archhead .count{font:500 13px var(--sans);color:var(--muted)}.archhead .count b{color:var(--ink)}
 .filters{display:grid;gap:12px;margin:0 0 30px;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:14px}
 .fgroup{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;align-items:start}
-.fgroup h3{font:600 12.5px/26px var(--sans);color:var(--muted);margin:0}
+.fgroup .fgl{font:600 12.5px/26px var(--sans);color:var(--muted);margin:0}
 .filters .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;overflow:visible}
 .filters .tagbtn{background:var(--paper)}
 .filters .tagbtn.yr::before{display:none}
@@ -351,7 +350,7 @@ ol.alist li:hover .ab a{color:var(--accent)}
 @media (max-width:860px){
  .filters{padding:12px}
  .fgroup{grid-template-columns:minmax(0,1fr);gap:6px}
- .fgroup h3{line-height:1.2}
+ .fgroup .fgl{line-height:1.2}
  .filters .tags{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -12px;padding:0 12px 2px}
  .filters .tags::-webkit-scrollbar{display:none}
  .filters .tagbtn{white-space:nowrap}
@@ -386,7 +385,7 @@ ol.alist li:hover .ab a{color:var(--accent)}
 .ddopt:disabled{opacity:.4;cursor:default}
 .filters{overflow:visible}
 .fgroup .dd{justify-self:start;text-align:left;width:auto}
-.fgroup h3{line-height:30px}
+.fgroup .fgl{line-height:30px}
 
 .ddopt span{display:inline-flex;align-items:center;gap:8px}
 .dd .cdot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--c);flex:none}
@@ -543,15 +542,38 @@ html{scroll-padding-top:86px}
  html body .sm-name .ch{animation:none!important}
 }
 .sm-nav{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;font-size:14.5px}
-.sm-nav a{color:var(--muted);text-decoration:none}
+.sm-nav a{display:inline-flex;align-items:center;min-height:32px;padding-inline:3px;color:var(--muted);text-decoration:none}
 .sm-nav a:hover,.sm-nav a[aria-current="page"]{color:var(--ink)}
 .sm-nav a[aria-current="page"]{box-shadow:inset 0 -3px 0 var(--sun)}
-.sm-nav .sm-rnd{display:inline-flex;align-items:center;gap:8px;font:700 14px var(--sans);color:var(--sun-ink);background:var(--sun);padding:9px 14px;box-shadow:none}
+.sm-nav .sm-rnd{display:inline-flex;align-items:center;gap:8px;min-height:40px;font:700 14px var(--sans);color:var(--sun-ink);background:var(--sun);padding:9px 14px;box-shadow:none}
 .sm-nav .sm-rnd:hover{color:var(--sun-ink)}
 .sm-rnd svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .4s}
 .sm-rnd:hover svg{transform:rotate(180deg)}
-@media (max-width:680px){.sm-nav a:not(.sm-rnd){display:none}.sm-top{flex-wrap:nowrap;gap:10px}}
-@media (max-width:420px){.sm-brand{gap:9px}.sm-brand .sm-name{font-size:18px;white-space:nowrap}.sm-nav .sm-rnd{font-size:13px;padding:8px 10px;gap:6px;white-space:nowrap}}
+@media (pointer:coarse){.sm-nav a{min-height:44px;padding-inline:6px}.sm-nav .sm-rnd{min-height:44px}}
+@media (max-width:680px){
+ .sm-nav a:not(.sm-rnd):not([href$="abone.html"]){display:none}
+ .sm-top{flex-wrap:nowrap;gap:8px;padding-block:12px}
+ .sm-nav{gap:4px;flex-wrap:nowrap}
+ .sm-nav a{min-height:44px;padding-inline:6px}
+ .sm-nav .sm-rnd{min-height:44px;padding:8px 11px;gap:5px;font-size:13.5px;white-space:nowrap}
+ .sm-brand{min-width:0}
+}
+@media (max-width:420px){
+ .sm-top{padding-inline:12px}
+ .sm-brand{gap:7px}
+ .sm-brand .sm-name{font-size:15px;white-space:nowrap}
+ .sm-mark{font-size:26px}
+ .sm-nav a{font-size:13px;padding-inline:4px}
+ .sm-nav .sm-rnd{font-size:12px;padding:8px 8px;gap:4px}
+ .sm-nav .sm-rnd svg{width:15px;height:15px}
+}
+/* Çok dar ekranlarda (≤350 px) site adı görsel olarak gizlenir, küp ve bağlantılar tek satırda kalır;
+   ad ekran okuyuculara görünür kalır. */
+@media (max-width:350px){
+ .sm-top{padding-inline:10px}
+ .sm-brand{gap:0}
+ .sm-brand .sm-name{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+}
 
 /* Konu: renkli kare + koyu yazı */
 /* Konu etiketi: sakin, küçük harf, ince; renkli kare konu rengini taşır */
@@ -625,9 +647,15 @@ figure.chart{border-radius:0;background:var(--card)}
 .sm-pagehead .count{font:600 14px var(--sans);color:var(--muted)}
 .sm-pagehead .count b{font:400 30px/1 var(--head);color:var(--ink);margin-right:6px}
 
+/* 404 sayfası */
+.sm-404-body{padding-block:26px 42px;max-width:62ch}
+.sm-404-body p{margin:0 0 16px}
+.sm-go{display:inline-flex;align-items:center;gap:10px;background:var(--sun);color:var(--sun-ink)!important;font:700 14.5px var(--sans);padding:13px 19px;text-decoration:none}
+.sm-go:hover{background:var(--sun-ink);color:var(--sun)!important}
+
 .sm-page .filters{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;padding:18px 0;border:0;border-bottom:1px solid var(--line);background:none;border-radius:0;margin:0;box-shadow:none}
 .sm-page .fgroup{display:flex;align-items:center;gap:10px}
-.sm-page .fgroup h3{font:700 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0}
+.sm-page .fgroup .fgl{font:700 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0}
 .sm-page .ddbtn{border-radius:0;background:var(--paper);color:var(--ink);border:1.5px solid var(--ink);font:700 13.5px var(--sans);padding:8px 12px}
 .sm-page .ddbtn i{background:var(--sun);color:var(--sun-ink);border-radius:0}
 .sm-page .ddbtn .cdot{border-radius:0;box-shadow:none}
@@ -647,7 +675,7 @@ figure.chart{border-radius:0;background:var(--card)}
 .sm-arch .ar:hover h3{text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:4px;text-underline-offset:3px}
 .sm-arch .ar .dur{font-size:13px;color:var(--muted);white-space:nowrap}
 .sm-arch .empty{padding:30px 0;color:var(--muted)}
-@media (max-width:680px){.sm-arch .ar{grid-template-columns:44px 92px minmax(0,1fr);gap:12px}.sm-arch .ar .dur{display:none}.sm-arch .sm-day{font-size:22px}.sm-arch .ar h3{font-size:16px}.sm-page .fgroup h3{display:none}}
+@media (max-width:680px){.sm-arch .ar{grid-template-columns:44px 92px minmax(0,1fr);gap:12px}.sm-arch .ar .dur{display:none}.sm-arch .sm-day{font-size:22px}.sm-arch .ar h3{font-size:16px}.sm-page .fgroup .fgl{display:none}}
 
 .sm-sub{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding-block:34px 10px;align-items:start}
 .sm-subpanel{background:var(--sun);color:var(--sun-ink);padding:clamp(24px,3.4vw,40px);display:grid;gap:16px}
