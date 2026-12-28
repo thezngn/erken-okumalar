@@ -3,6 +3,8 @@
 
 body.sabah{font-size:15px;line-height:1.55}
 .sabah a{text-decoration:none}
+/* Alt bilgi ve imzadaki bağlantılar yalnız renkle değil, alt çizgiyle de ayrılsın */
+.sabah .sig a,.sabah .site-foot a{text-decoration:underline;text-underline-offset:2px}
 .sabah ol.list{display:none}
 .sabah h2::before{display:none}
 
@@ -48,20 +50,20 @@ hr.sm-rv{transform:scaleX(0);transition:transform 1s cubic-bezier(.77,0,.18,1),o
 /* ---------- Önceki iki gün + rastgele kartı ---------- */
 .sm-prev{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.78fr);gap:clamp(18px,2.6vw,32px);padding-block:30px;border-bottom:1px solid var(--line);align-items:start}
 
-.sm-rc{background:var(--ink);color:var(--paper);padding:14px 14px 16px;display:grid;gap:12px;align-self:stretch;min-width:0}
+.sm-rc{--rc-bg:#14161a;--rc-ink:#f3f0e9;background:var(--rc-bg);color:var(--rc-ink);padding:14px 14px 16px;display:grid;gap:12px;align-self:stretch;min-width:0}
 .sm-rc-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .sm-rc-head .sm-eyebrow{display:inline-flex;align-items:center;gap:7px;color:var(--sun)}
 .sm-rc-head svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.sm-rc-n{font:600 11px var(--sans);color:color-mix(in srgb,var(--paper) 60%,transparent);font-variant-numeric:tabular-nums}
+.sm-rc-n{font:600 11px var(--sans);color:color-mix(in srgb,var(--rc-ink) 60%,transparent);font-variant-numeric:tabular-nums}
 .sm-rc-stage{display:grid;overflow:hidden}
-.sm-rs{grid-area:1/1;display:grid;gap:10px;align-content:start;color:var(--paper);transition:transform .7s cubic-bezier(.7,0,.2,1),opacity .7s ease}
+.sm-rs{grid-area:1/1;display:grid;gap:10px;align-content:start;color:var(--rc-ink);transition:transform .7s cubic-bezier(.7,0,.2,1),opacity .7s ease}
 .sm-rs.enter{transform:translateX(105%);opacity:.4}
 .sm-rs.leave{transform:translateX(-105%);opacity:0}
-.sm-rs .sm-ph{aspect-ratio:4/3;background:color-mix(in srgb,var(--paper) 12%,transparent)}
-.sm-rs .sm-k::before{outline:1px solid color-mix(in srgb,var(--paper) 35%,transparent)}
-.sm-rs h3{font:400 clamp(17px,1rem + .35vw,20px)/1.2 var(--head);margin:0;text-wrap:balance;color:var(--paper)}
+.sm-rs .sm-ph{aspect-ratio:4/3;background:color-mix(in srgb,var(--rc-ink) 12%,transparent)}
+.sm-rs .sm-k::before{outline:1px solid color-mix(in srgb,var(--rc-ink) 35%,transparent)}
+.sm-rs h3{font:400 clamp(17px,1rem + .35vw,20px)/1.2 var(--head);margin:0;text-wrap:balance;color:var(--rc-ink)}
 .sm-rs:hover h3{text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:3px;text-underline-offset:3px}
-.sm-rs .sm-meta{color:color-mix(in srgb,var(--paper) 62%,transparent)}
+.sm-rs .sm-meta{color:color-mix(in srgb,var(--rc-ink) 62%,transparent)}
 @media (min-width:1061px){
  .sm-prev .sm-pc{grid-template-columns:minmax(0,1fr);gap:14px}
  .sm-prev .sm-pc .sm-ph{aspect-ratio:16/10}
@@ -81,7 +83,7 @@ hr.sm-rv{transform:scaleX(0);transition:transform 1s cubic-bezier(.77,0,.18,1),o
 .sm-pc h3{font:400 clamp(19px,1.05rem + .5vw,24px)/1.18 var(--head);margin:0;text-wrap:balance}
 .sm-pc p{margin:0;color:var(--muted);font-size:14.5px}
 .sm-pc p[hidden]{display:none}
-.sm-pc:hover h3,.sm-row:hover h4{text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:4px;text-underline-offset:3px}
+.sm-pc:hover h3,.sm-row:hover h3{text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:4px;text-underline-offset:3px}
 
 /* ---------- Önceki sabahlar + sağ sütun ---------- */
 .sm-body{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:48px;padding-block:30px 10px}
@@ -92,7 +94,7 @@ hr.sm-rv{transform:scaleX(0);transition:transform 1s cubic-bezier(.77,0,.18,1),o
 .sm-row{display:grid;grid-template-columns:64px 170px minmax(0,1fr);gap:20px;padding-block:18px;border-bottom:1px solid var(--line);align-items:center;color:var(--ink)}
 .sm-row[hidden]{display:none}
 .sm-row .sm-ph{aspect-ratio:4/3}
-.sm-row h4{font:400 19px/1.24 var(--head);margin:8px 0 6px;text-wrap:balance}
+.sm-row h3{font:400 19px/1.24 var(--head);margin:8px 0 6px;text-wrap:balance}
 .sm-more{display:inline-block;margin-top:18px;font-weight:700;font-size:14.5px;border-bottom:3px solid var(--sun);color:var(--ink)}
 .sm-empty{color:var(--muted);padding:18px 0}
 
@@ -138,7 +140,7 @@ hr.sm-rv{transform:scaleX(0);transition:transform 1s cubic-bezier(.77,0,.18,1),o
  .sm-pc p{display:none}
  .sm-row{grid-template-columns:44px 92px minmax(0,1fr);gap:12px}
  .sm-day{font-size:22px}
- .sm-row h4{font-size:16px}
+ .sm-row h3{font-size:16px}
 }
 @media (prefers-reduced-motion:reduce){
  .sabah *,.sabah *::after{animation:none!important;transition:none!important}

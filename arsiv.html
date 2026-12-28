@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23f5c444'/%3E%3Ccircle cx='16' cy='20' r='8' fill='%23fff3c4'/%3E%3Ccircle cx='16' cy='20' r='6' fill='%23f39a1e'/%3E%3Crect y='20' width='32' height='12' rx='5' fill='%23f5c444'/%3E%3Crect x='3' y='20' width='26' height='2.8' fill='%2314161a'/%3E%3Crect x='9' y='25.5' width='14' height='2.2' fill='%2314161a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261201f">
+<link rel="stylesheet" href="style.css?v=20261228a">
 <script data-goatcounter="https://thezngn.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <!-- og -->
 <meta property="og:site_name" content="Erken Okumalar">
@@ -137,12 +137,12 @@ function render(){
  vis.forEach(function(x){
   var y=x.d.getFullYear(),m=x.d.getMonth(),k=y+'-'+m;
   if(k!==key){if(key!==null)h+='</section>';h+='<section class="ag"><h2 class="ah">'+MON[m]+' '+y+' <i>'+vis.filter(function(z){return z.d.getFullYear()===y&&z.d.getMonth()===m}).length+' okuma</i></h2>';key=k}
-  h+='<a class="ar" href="'+esc(x.href)+'"><span class="sm-day">'+x.d.getDate()+'<small>'+MON[m].slice(0,3)+' · '+DAY[x.d.getDay()].slice(0,3)+'</small></span><figure class="sm-ph" data-img="'+esc(x.href)+'"><img alt="" loading="lazy" decoding="async"></figure><span><span class="sm-tags">'+x.tags.map(function(t){return '<span class="sm-k '+hue(t)+'">'+esc(t)+'</span>'}).join('')+'</span><h4>'+esc(x.title)+'</h4></span><span class="dur">'+esc(x.dur)+'</span></a>';
+  h+='<a class="ar" href="'+esc(x.href)+'"><span class="sm-day">'+x.d.getDate()+'<small>'+MON[m].slice(0,3)+' · '+DAY[x.d.getDay()].slice(0,3)+'</small></span><figure class="sm-ph" data-img="'+esc(x.href)+'"><img alt="" loading="lazy" decoding="async"></figure><span><span class="sm-tags">'+x.tags.map(function(t){return '<span class="sm-k '+hue(t)+'">'+esc(t)+'</span>'}).join('')+'</span><h3>'+esc(x.title)+'</h3></span><span class="dur">'+esc(x.dur)+'</span></a>';
  });
  h+='</section>';box.innerHTML=h;paint();
 }
 })();
 </script>
-<script src="site.js?v=20261201f" defer></script>
+<script src="site.js?v=20261228a" defer></script>
 </body>
 </html>

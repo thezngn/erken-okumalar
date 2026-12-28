@@ -10,8 +10,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23f5c444'/%3E%3Ccircle cx='16' cy='20' r='8' fill='%23fff3c4'/%3E%3Ccircle cx='16' cy='20' r='6' fill='%23f39a1e'/%3E%3Crect y='20' width='32' height='12' rx='5' fill='%23f5c444'/%3E%3Crect x='3' y='20' width='26' height='2.8' fill='%2314161a'/%3E%3Crect x='9' y='25.5' width='14' height='2.2' fill='%2314161a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261201f">
-<link rel="stylesheet" href="home.css?v=20261201h">
+<link rel="stylesheet" href="style.css?v=20261228a">
+<link rel="stylesheet" href="home.css?v=20261228a">
 <script data-goatcounter="https://thezngn.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <!-- og -->
 <meta property="og:site_name" content="Erken Okumalar">
@@ -186,14 +186,26 @@ function initRandom(){
 
 /* Önceki sabahlar + konu süzgeci */
 var rows=document.getElementById('sm-rows');
-rows.innerHTML=rest.map(function(r){return '<a class="sm-row" href="'+esc(r.href)+'" data-t="'+esc(r.tags.join('|'))+'"><div class="sm-day">'+r.d.getDate()+'<small>'+MON[r.d.getMonth()].slice(0,3)+' · '+DAY[r.d.getDay()].slice(0,3)+'</small></div>'+ph(r)+'<div>'+tags(r)+'<h4>'+esc(r.title)+'</h4><div class="sm-meta" data-rd="'+esc(r.href)+'"><span>'+esc(r.dur)+'</span></div></div></a>'}).join('')+'<p class="sm-empty" hidden>Bu konuda başka okuma yok.</p>';
+rows.innerHTML=rest.map(function(r){return '<a class="sm-row" href="'+esc(r.href)+'" data-t="'+esc(r.tags.join('|'))+'"><div class="sm-day">'+r.d.getDate()+'<small>'+MON[r.d.getMonth()].slice(0,3)+' · '+DAY[r.d.getDay()].slice(0,3)+'</small></div>'+ph(r)+'<div>'+tags(r)+'<h3>'+esc(r.title)+'</h3><div class="sm-meta" data-rd="'+esc(r.href)+'"><span>'+esc(r.dur)+'</span></div></div></a>'}).join('')+'<p class="sm-empty" hidden>Bu konuda başka okuma yok.</p>';
 var active=null,tb=document.getElementById('sm-topics'),count=document.getElementById('sm-count');
 /* Konuya tıklayınca arşiv o konu seçili açılır (tüm zamanlar) */
 names.forEach(function(n){var b=document.createElement('a');b.href='arsiv.html?konu='+encodeURIComponent(n);b._k=n;b.title=n+' okumalarının hepsi arşivde';b.innerHTML='<span class="sm-k '+kc(n)+'">'+esc(n)+'</span><i>'+cnt[n]+'</i>';tb.appendChild(b)});
 var tn=document.getElementById('sm-topn');if(tn)tn.textContent=names.length+' konu';
+/* Okunma sayıları (GoatCounter): yalnız görünen kartlar için, okuma başına tek istek */
+var rdBase='https://thezngn.goatcounter.com/counter/',rdDir=location.pathname.replace(/[^\/]*$/,''),rdAsk={};
+function rdNum(v){return parseInt(String(v).replace(/\D/g,''),10)||0}
+function rdGet(p){return fetch(rdBase+encodeURIComponent(p)+'.json').then(function(r){return r.ok?r.json():null}).then(function(d){return d&&d.count?rdNum(d.count):null}).catch(function(){return null})}
+function rdCount(f){
+ if(!rdAsk[f]){
+  var ps=[rdDir+f,rdDir+f.replace(/\.html$/,'')];
+  rdAsk[f]=new Promise(function(res){var i=0;(function next(){if(i>=ps.length){res(null);return}rdGet(ps[i++]).then(function(n){if(n===null){next();return}res(Math.max(n,1))})})()});
+ }
+ return rdAsk[f];
+}
+function loadRd(el){if(!el||el._rd)return;el._rd=1;rdCount(el.getAttribute('data-rd')).then(function(n){if(n===null)return;var s=document.createElement('span');s.className='sm-rd';s.textContent=n+' kez okundu';el.appendChild(s)})}
 function filter(){
  var shown=0;
- [].forEach.call(rows.querySelectorAll('.sm-row'),function(el,i){var ok=active?el.getAttribute('data-t').split('|').indexOf(active)>-1:i<ROWS;el.hidden=!ok;if(ok){shown++;load(el.querySelector('.sm-ph'))}});
+ [].forEach.call(rows.querySelectorAll('.sm-row'),function(el,i){var ok=active?el.getAttribute('data-t').split('|').indexOf(active)>-1:i<ROWS;el.hidden=!ok;if(ok){shown++;load(el.querySelector('.sm-ph'));loadRd(el.querySelector('.sm-meta[data-rd]'))}});
  rows.querySelector('.sm-empty').hidden=shown>0;
   count.innerHTML=active?esc(active)+' · '+shown+' okuma <button type="button" id="sm-clear">Süzgeci kaldır</button>':'';
  var c=document.getElementById('sm-clear');if(c)c.onclick=function(){active=null;filter()};
@@ -209,19 +221,29 @@ pick();rnd.addEventListener('click',function(){setTimeout(pick,0)});
 /* Kapak fotoğrafları: kapaklar.json, yoksa okuma sayfasındaki ilk fotoğraf */
 var covers=null,wait=[];
 function setImg(fig,src){var img=fig.querySelector('img');if(!src){return}
- img.onerror=function(){img.onerror=null;img.removeAttribute('srcset');img.src=src};img.onload=function(){fig.classList.add('ok')};
- if(fig.classList.contains('sm-hero')){
+ var hero=fig.classList.contains('sm-hero'),main=src.replace(/^images\//,hero?'images/genis/':'images/kucuk/'),tries=0;
+ /* Önce asıl kopyayı bir kez daha dene (geçici hata), o da olmazsa kökteki orijinale düş. */
+ img.onload=function(){fig.classList.add('ok')};
+ img.onerror=function(){
+  img.removeAttribute('srcset');
+  var t=tries++;
+  if(t===0&&main!==src){img.src=main+(main.indexOf('?')<0?'?r=1':'&r=1');return}
+  if(t===1&&main!==src){img.src=src;return}
+  img.onerror=null;
+ };
+ if(hero){
   /* Bugün bloğu: yüksek çözünürlüklü kopya (2400 px); yakınlaşma efektinde de net kalsın diye ekran genişliğinden büyük seçilir */
   img.sizes='(max-width:900px) 100vw, 62vw';
-  img.srcset=src.replace(/^images\//,'images/genis/')+' 2400w';
-  img.src=src.replace(/^images\//,'images/genis/');
- }else img.src=src.replace(/^images\//,'images/kucuk/')}
+  img.srcset=main+' 2400w';
+  img.src=main;
+ }else img.src=main}
 function fromPage(fig,href){fetch(href).then(function(r){return r.ok?r.text():''}).then(function(t){var m=t.match(/<figure class="photo">\s*<img[^>]*src="(images\/[^"]+)"/);setImg(fig,m&&m[1])}).catch(function(){})}
 function load(fig){if(!fig||fig._l)return;fig._l=1;var h=fig.getAttribute('data-img');if(covers===null){wait.push(fig);return}covers[h]?setImg(fig,covers[h]):fromPage(fig,h)}
 fetch('kapaklar.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():{}}).catch(function(){return{}}).then(function(j){covers=j||{};wait.splice(0).forEach(function(f){f._l=0;load(f)})});
 [].forEach.call(document.querySelectorAll('#sm-today .sm-hero,#sm-prev .sm-ph'),load);
 initRandom();
 filter();
+[].forEach.call(document.querySelectorAll('#sm-prev .sm-pc .sm-meta[data-rd]'),loadRd);
 
 /* Açıklamalar feed.xml'den */
 fetch('feed.xml').then(function(r){return r.ok?r.text():''}).then(function(x){
@@ -230,17 +252,8 @@ fetch('feed.xml').then(function(r){return r.ok?r.text():''}).then(function(x){
  var p=document.querySelector('#sm-today .sm-desc');if(map[now.href]){p.textContent=map[now.href];p.hidden=false}
  [].forEach.call(document.querySelectorAll('#sm-prev .sm-desc'),function(q){var d=map[q.getAttribute('data-for')];if(d){q.textContent=d;q.hidden=false}});
 }).catch(function(){});
-
-/* Okunma sayıları (GoatCounter) */
-var base='https://thezngn.goatcounter.com/counter/',dir=location.pathname.replace(/[^\/]*$/,'');
-function num(v){return parseInt(String(v).replace(/\D/g,''),10)||0}
-function get(p){return fetch(base+encodeURIComponent(p)+'.json').then(function(r){return r.ok?r.json():null}).then(function(d){return d&&d.count?num(d.count):null}).catch(function(){return null})}
-[].forEach.call(document.querySelectorAll('[data-rd]'),function(el){
- var f=el.getAttribute('data-rd'),ps=[dir+f,dir+f.replace(/\.html$/,'')],i=0;
- (function next(){if(i>=ps.length)return;get(ps[i++]).then(function(n){if(n===null){next();return}var s=document.createElement('span');s.className='sm-rd';s.textContent=Math.max(n,1)+' kez okundu';el.appendChild(s)})})();
-});
 })();
 </script>
-<script src="site.js?v=20261201f" defer></script>
+<script src="site.js?v=20261228a" defer></script>
 </body>
 </html>
