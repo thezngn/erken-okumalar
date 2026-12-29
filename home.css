@@ -30,7 +30,6 @@ body.sabah{font-size:15px;line-height:1.55}
 /* Kapak yazısı: fotoğrafın üstüne binen dev başlık */
 .sm-cover{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:clamp(10px,1.3vw,16px);
  padding:clamp(18px,3vw,34px) max(18px,calc((100% - 1200px)/2 + 18px)) clamp(34px,5vw,64px)}
-.sm-cover .sm-eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--sun);color:var(--sun-ink);padding:8px 12px;margin-bottom:auto;box-shadow:5px 5px 0 rgba(10,10,10,.72)}
 .sm-cover .sm-tags{gap:6px 16px}
 .sm-cover .sm-k{color:#f6f1e6;font-weight:600;text-shadow:0 1px 10px rgba(0,0,0,.6)}
 .sm-cover .sm-k::before{outline:1.5px solid rgba(255,255,255,.75);outline-offset:1px}
@@ -179,7 +178,6 @@ hr.sm-rv{transform:scaleX(0);transition:transform 1s cubic-bezier(.77,0,.18,1),o
 @media (max-width:680px){
  .sm-hero{min-height:clamp(400px,104vw,520px)}
  .sm-cover{padding:18px 18px 64px}
- .sm-cover .sm-eyebrow{font-size:10.5px;padding:7px 10px}
  .sm-panel{margin:-42px 12px 0;padding:16px 18px 18px}
  .sm-prev{grid-template-columns:minmax(0,1fr)}
  .sm-rc-pause{width:44px;height:44px}
