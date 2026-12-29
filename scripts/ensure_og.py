@@ -148,7 +148,7 @@ if idx:
         if all(os.path.exists(os.path.join(ROOT, v)) for v in variants):
             srcset = ", ".join(BASE + v + " %dw" % w for v, w in zip(variants, widths))
             PRELOAD = ('<!-- preload -->\n<link rel="preload" as="image" type="image/webp" fetchpriority="high" '
-                       'imagesrcset="%s" imagesizes="(max-width:900px) 100vw, 62vw">\n<!-- /preload -->' % srcset)
+                       'imagesrcset="%s" imagesizes="100vw">\n<!-- /preload -->' % srcset)
 
 # 4. Yaz
 changed = []

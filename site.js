@@ -16,10 +16,10 @@
   /* Sekme simgesi: sayfada yoksa (okuma sayfaları) ekle */
   if(!document.querySelector('link[rel="icon"]')){
     var ic=document.createElement('link');ic.rel='icon';
-    ic.href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23f5c444'/%3E%3Ccircle cx='16' cy='20' r='8' fill='%23fff3c4'/%3E%3Ccircle cx='16' cy='20' r='6' fill='%23f39a1e'/%3E%3Crect y='20' width='32' height='12' rx='5' fill='%23f5c444'/%3E%3Crect x='3' y='20' width='26' height='2.8' fill='%2314161a'/%3E%3Crect x='9' y='25.5' width='14' height='2.2' fill='%2314161a'/%3E%3C/svg%3E";
+    ic.href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23f5c444'/%3E%3Cg stroke='%2314161a' stroke-width='1.3' stroke-linecap='round'%3E%3Cpath d='M16 7.5V4'/%3E%3Cpath d='M20 8.5l1.6-3.4'/%3E%3Cpath d='M12 8.5l-1.6-3.4'/%3E%3Cpath d='M22.5 10l2.9-2.4'/%3E%3Cpath d='M9.5 10l-2.9-2.4'/%3E%3Cpath d='M24 13.3l3.7-1'/%3E%3Cpath d='M8 13.3l-3.7-1'/%3E%3C/g%3E%3Ccircle cx='16' cy='17' r='7' fill='%23fff3c4'/%3E%3Ccircle cx='16' cy='17' r='5' fill='%23f39a1e'/%3E%3Cpath d='M12.6 15.2a4 4 0 0 1 4.9-2.1' fill='none' stroke='%23fff3c4' stroke-width='1' stroke-linecap='round'/%3E%3Crect y='21' width='32' height='11' fill='%2314161a'/%3E%3Cpath d='M2.5 25q6.5-2.75 13.5.25v4.25q-7-2.75-13.5-.25Z' fill='%23fffaf0'/%3E%3Cpath d='M29.5 25q-6.5-2.75-13.5.25v4.25q7-2.75 13.5-.25Z' fill='%23fffaf0'/%3E%3Cpath d='M16 25.25V29.5' stroke='%2314161a' stroke-width='.8'/%3E%3C/svg%3E";
     document.head.appendChild(ic);
   }
-  /* Logo: dönen küp + "Okumalar" harfleri sırayla döner; fare üstündeyken küp ona doğru eğilir */
+  /* Amblem: sarı kare üzerinde açık kitaptan doğan güneş; "Okumalar" harfleri sırayla takla atar */
   [].forEach.call(document.querySelectorAll('.sm-mark'),function(m){
     if(m.classList.contains('on'))return;
     m.innerHTML='<svg class="sm-emblem" viewBox="0 0 64 64" aria-hidden="true" focusable="false">'+
@@ -51,11 +51,6 @@
     for(var i=0;i<t.length;i++)h+='<span class="ch'+(i>=cut&&cut>0?' fl':'')+'" style="--n:'+(i-cut)+'">'+t[i].replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</span>';
     n.setAttribute('aria-label',t);n.innerHTML=h;
   });
-  var brand=top.querySelector('.sm-brand'),mk=top.querySelector('.sm-mark');
-  if(brand&&mk&&matchMedia('(hover:hover)').matches){
-    brand.addEventListener('pointermove',function(e){var r=brand.getBoundingClientRect();mk.style.setProperty('--rx',((e.clientX-r.left)/r.width-.5).toFixed(3));mk.style.setProperty('--ry',((e.clientY-r.top)/r.height-.5).toFixed(3))});
-    brand.addEventListener('pointerleave',function(){mk.style.setProperty('--rx',0);mk.style.setProperty('--ry',0)});
-  }
   var rnd=top.querySelector('.sm-rnd');
   if(!rnd||document.body.classList.contains('sabah'))return; /* ana sayfa kendi listesinden seçer */
   var here=location.pathname.split('/').pop();
