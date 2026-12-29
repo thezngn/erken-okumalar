@@ -520,7 +520,7 @@ a:hover{text-decoration-thickness:4px;color:var(--ink)}
 html{scroll-padding-top:86px}
 .sm-brand{display:flex;align-items:center;gap:12px;margin-right:auto;min-width:0;text-decoration:none}
 /* Site adı: Fraunces (roman "Erken", italik "Okumalar") + sarı kare nokta */
-.sm-brand .sm-name{font:900 clamp(20px,1rem + .72vw,27px)/1.05 "Fraunces",Georgia,serif;letter-spacing:-.02em;margin:0;color:var(--ink)}
+.sm-brand .sm-name{font:600 clamp(20px,1rem + .72vw,28px)/1.05 "Bodoni Moda",Georgia,serif;letter-spacing:-.005em;margin:0;color:var(--ink)}
 .sm-name .ch{display:inline-block;white-space:pre}
 .sm-name .ch.fl{font-style:italic;transform-origin:50% 55%;animation:sm-flip 12s cubic-bezier(.7,0,.25,1) infinite;animation-delay:calc(var(--n)*70ms)}
 .sm-name::after{content:"";display:inline-block;width:.22em;height:.22em;margin-left:.14em;background:var(--sun);vertical-align:.08em}
