@@ -43,8 +43,8 @@ body.sabah{font-size:15px;line-height:1.55}
 .sm-panel{position:absolute;right:max(18px,calc((100% - 1200px)/2 + 18px));bottom:clamp(26px,4.4vw,56px);z-index:5;width:clamp(290px,29vw,370px);
  overflow:hidden;background:linear-gradient(158deg,#fadf86 0%,var(--sun) 46%,#ecb432 100%);color:var(--sun-ink);padding:clamp(18px,2vw,26px);
  display:flex;flex-direction:column;gap:14px;box-shadow:10px 10px 0 rgba(10,10,10,.86),0 30px 60px -26px rgba(0,0,0,.75);
- opacity:0;transform:translateY(28px) rotate(3.5deg) scale(.96);transition:opacity .6s ease .3s,transform .85s var(--ease) .22s}
-.sm-today.in .sm-panel{opacity:1;transform:rotate(-1.6deg) scale(1)}
+ opacity:0;transform:translateY(28px) scale(.96);transition:opacity .6s ease .3s,transform .85s var(--ease) .22s}
+.sm-today.in .sm-panel{opacity:1;transform:none}
 .sm-panel>*{position:relative;z-index:1}
 .sm-sunrise{position:absolute!important;z-index:0!important;right:-28%;bottom:-72%;width:118%;aspect-ratio:1;border-radius:50%;
  background:radial-gradient(circle at 50% 50%,#fff3c4 0 22%,rgba(255,236,170,.55) 38%,rgba(245,196,68,0) 66%);
@@ -169,7 +169,6 @@ hr.sm-rv{transform:scaleX(0);transition:transform 1s cubic-bezier(.77,0,.18,1),o
  /* Kart fotoğrafın alt kenarına biner, ofset gölgesiyle aşağı taşar */
  .sm-panel{position:relative;right:auto;bottom:auto;width:auto;margin:-46px 14px 0;padding:18px 20px;
   box-shadow:8px 8px 0 rgba(10,10,10,.86),0 26px 46px -26px rgba(0,0,0,.6)}
- .sm-today.in .sm-panel{transform:rotate(-1.1deg)}
 }
 @media (max-width:900px){
  .sm-body{grid-template-columns:minmax(0,1fr)}
