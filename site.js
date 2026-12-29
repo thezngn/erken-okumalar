@@ -22,7 +22,27 @@
   /* Logo: dönen küp + "Okumalar" harfleri sırayla döner; fare üstündeyken küp ona doğru eğilir */
   [].forEach.call(document.querySelectorAll('.sm-mark'),function(m){
     if(m.classList.contains('on'))return;
-    m.innerHTML='<span class="sm-tilt"><span class="sm-cube"><i class="f1"></i><i class="f2"></i><i class="f3"></i><i class="f4"></i><i class="f5"></i><i class="f6"></i></span></span>';
+    m.innerHTML='<svg class="sm-emblem" viewBox="0 0 64 64" aria-hidden="true" focusable="false">'+
+      '<rect width="64" height="64" fill="#f5c444"/>'+
+      '<g class="sm-rays" stroke="#14161a" stroke-width="2.2" stroke-linecap="round">'+
+        '<path d="M32 18.5V11"/><path d="M39 20l3.1-6.8"/><path d="M25 20l-3.1-6.8"/>'+
+        '<path d="M44.6 24.4l5.8-4.8"/><path d="M19.4 24.4l-5.8-4.8"/>'+
+        '<path d="M47.9 30.7l7.3-1.9"/><path d="M16.1 30.7l-7.3-1.9"/>'+
+      '</g>'+
+      '<g class="sm-sun">'+
+        '<circle cx="32" cy="35" r="14" fill="#fff3c4"/>'+
+        '<circle cx="32" cy="35" r="10" fill="#f39a1e"/>'+
+        '<path d="M25.2 31.4a8 8 0 0 1 9.8-4.2" fill="none" stroke="#fff3c4" stroke-width="1.8" stroke-linecap="round"/>'+
+      '</g>'+
+      '<rect y="42" width="64" height="22" fill="#14161a"/>'+
+      '<path d="M5 50q13-5.5 27 .5v8.5q-14-5.5-27-.5Z" fill="#fffaf0"/>'+
+      '<path d="M59 50q-13-5.5-27 .5v8.5q14-5.5 27-.5Z" fill="#fffaf0"/>'+
+      '<path d="M32 50.5V59" stroke="#14161a" stroke-width="1.4"/>'+
+      '<g fill="none" stroke="#f5c444" stroke-width="1.4" stroke-linecap="round">'+
+        '<path d="M10 52.8q6-2.2 13-.4"/><path d="M10 55.6q6-2 13-.3"/>'+
+        '<path d="M54 52.8q-6-2.2-13-.4"/><path d="M54 55.6q-6-2-13-.3"/>'+
+      '</g>'+
+    '</svg>';
     m.classList.add('on');
   });
   [].forEach.call(document.querySelectorAll('.sm-name'),function(n){
